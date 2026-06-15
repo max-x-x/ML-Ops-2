@@ -1,0 +1,501 @@
+transaction_time,merch,cat_id,amount,name_1,name_2,gender,street,one_city,us_state,post_code,lat,lon,population_city,jobs,merchant_lat,merchant_lon
+2019-07-29 18:28,"fraud_Baumbach, Feeney and Morar",shopping_net,3.48,Lauren,Williams,F,065 Jones Stravenue,Lake Oswego,OR,97034,45.4093,-122.6847,42817,Planning and development surveyor,46.150877,-123.523446
+2019-08-02 16:58,fraud_Hermann and Sons,shopping_pos,154.72,Amanda,Williams,F,02018 Gary Key Apt. 911,Independence,MO,64058,39.1412,-94.3515,123373,"Engineer, production",39.114843,-94.28566
+2019-11-03 19:48,fraud_Hoppe-Parisian,kids_pets,50.78,Scott,Martin,M,7483 Navarro Flats,Freedom,WY,83120,43.0172,-111.0292,471,"Education officer, museum",42.945284,-110.195568
+2019-07-24 08:44,fraud_Kunde-Sanford,misc_net,95.72,Bryan,Pugh,M,6366 French Field,Margaretville,NY,12455,42.1852,-74.6178,1988,Environmental health practitioner,43.081032,-73.997815
+2020-01-03 08:24,fraud_Towne LLC,misc_pos,37.39,Louis,Fisher,M,45654 Hess Rest,Fort Washakie,WY,82514,43.0048,-108.8964,1645,Freight forwarder,42.704556,-108.256823
+2019-03-04 02:04,"fraud_Greenfelder, Bartoletti and Davis",misc_net,19.94,Debra,Becker,F,384 Jonathan Hills,Iselin,NJ,8830,40.5716,-74.3167,18459,Emergency planning/management officer,40.16414,-74.234367
+2019-04-13 23:03,"fraud_Nitzsche, Kessler and Wolff",shopping_pos,931.0,Robert,Sanchez,M,7314 Johnson Square Apt. 296,Parkers Lake,KY,42634,36.8347,-84.4436,1565,"Designer, industrial/product",36.110802,-85.418446
+2019-02-01 13:35,fraud_Reichert-Weissnat,travel,7.31,Margaret,Mendez,F,7952 Karen Pike,De Soto,KS,66018,38.9462,-94.9714,5760,Chief Executive Officer,39.046419,-95.65991
+2019-04-13 16:33,"fraud_Hagenes, Kohler and Hoppe",food_dining,159.15,Ashley,Lopez,F,9333 Valentine Point,Bellmore,NY,11710,40.6729,-73.5365,34496,"Librarian, public",40.409228,-73.272329
+2019-07-09 17:42,"fraud_Langosh, Wintheiser and Hyatt",food_dining,11.78,Jared,Walters,M,3326 Hannah Fords,Cord,AR,72524,35.8184,-91.3375,376,"Designer, ceramics/pottery",35.559961,-91.719767
+2019-03-01 16:02,fraud_Shanahan-Lehner,personal_care,5.06,Christopher,Gomez,M,950 Dunn Squares,Tickfaw,LA,70466,30.5668,-90.482,8512,"Accountant, chartered public finance",29.621244,-89.99113
+2019-05-05 14:50,fraud_Emmerich-Rau,personal_care,128.86,Jennifer,Banks,F,561 Perry Cove,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",36.088923,-80.978829
+2019-04-22 14:27,"fraud_Schumm, McLaughlin and Carter",food_dining,137.96,Jessica,Perez,F,8172 Robertson Parkways Suite 072,Superior,AZ,85173,33.2887,-111.0985,2872,Petroleum engineer,33.526983,-110.770553
+2019-07-10 20:58,fraud_Gerhold LLC,home,40.47,Kimberly,Bush,F,6027 Scott Meadows Suite 494,Dell City,TX,79837,31.924,-105.2099,579,Hydrogeologist,31.304652,-104.987352
+2019-08-18 02:27,"fraud_Schumm, Bauch and Ondricka",grocery_pos,139.18,Jennifer,Vance,F,13299 Patrick Terrace,Rhame,ND,58651,46.1664,-103.7079,475,Illustrator,46.161032,-103.283134
+2019-11-03 03:00,fraud_Stracke-Lemke,grocery_pos,90.69,Matthew,Myers,M,4936 Michelle Points,Tower Hill,IL,62571,39.39,-88.9597,1532,Radio broadcast assistant,38.530089,-88.127949
+2019-07-29 17:27,fraud_Goldner-Lemke,entertainment,42.58,Richard,Brown,M,17819 Jose Mount Suite 657,Heidelberg,MS,39439,31.882,-88.9981,4573,"Exhibitions officer, museum/gallery",31.575979,-89.834639
+2019-12-14 04:14,fraud_Rutherford-Mertz,grocery_pos,68.07,David,Lewis,M,1499 Michael Rue,Arlington,VA,22213,38.8954,-77.1633,207410,Mudlogger,38.456362,-76.951358
+2019-02-10 02:30,fraud_Hudson-Ratke,grocery_pos,50.04,Frank,Anderson,M,0611 Stafford Valley Suite 504,Naples,FL,34112,26.1184,-81.7361,276002,"Programme researcher, broadcasting/film/video",25.152905,-82.32972
+2019-08-10 12:35,"fraud_Berge, Kautzer and Harris",personal_care,30.1,Melissa,Aguilar,F,21326 Taylor Squares Suite 708,Clarksville,TN,37040,36.522,-87.349,151785,Pathologist,35.782579,-86.780909
+2019-12-27 08:10,"fraud_Lockman, West and Runte",grocery_pos,108.49,Amanda,Vance,F,14601 Downs Skyway Apt. 440,Sterling City,TX,76951,31.8351,-101.0017,1143,"Scientist, biomedical",31.501202,-101.471499
+2019-03-18 07:22,fraud_Lesch Ltd,shopping_pos,17.06,Robert,Holland,M,431 Tracy Expressway,Milner,GA,30257,33.141,-84.1759,4138,Field seismologist,32.967143,-85.023237
+2019-11-25 22:47,"fraud_Schiller, Blanda and Johnson",home,45.79,Elizabeth,Glover,F,246 Stewart Green Suite 149,West Monroe,LA,71291,32.5317,-92.176,54185,"Radiographer, diagnostic",33.47107,-91.334744
+2019-05-05 15:10,"fraud_Champlin, Rolfson and Connelly",travel,1.57,Joshua,Carpenter,M,04975 Allison Shoal,Bronx,NY,10463,40.8798,-73.9067,1382480,"Therapist, drama",40.477294,-74.180075
+2019-12-10 15:36,fraud_Stiedemann Ltd,food_dining,39.11,Michael,Francis,M,1833 Jeanette Stravenue,Belgrade,MT,59714,45.7801,-111.1439,18182,"Engineer, drilling",45.979492,-111.222397
+2019-10-05 17:06,fraud_Gottlieb Group,kids_pets,1.02,Melody,Thompson,F,0362 Anderson Wall,Mound City,MO,64470,40.1362,-95.2138,1631,Architect,40.206686,-95.020039
+2020-01-13 22:23,"fraud_Zboncak, Rowe and Murazik",shopping_net,527.34,Kelsey,Richards,F,889 Sarah Station Suite 624,Holcomb,KS,67851,37.9931,-100.9893,2691,Arboriculturist,38.013845,-100.348981
+2019-07-26 16:53,fraud_Kulas Group,health_fitness,3.16,Robert,Ashley,M,1250 Christopher Prairie Suite 016,Port Costa,CA,94569,38.046,-122.1866,198,Armed forces training and education officer,37.060957,-122.896885
+2019-01-30 02:54,fraud_Pacocha-O'Reilly,grocery_pos,214.84,Allison,Allen,F,40624 Rebecca Spurs,De Witt,AR,72042,34.2853,-91.3336,5161,Electrical engineer,33.377193,-91.7273
+2019-03-10 22:59,"fraud_Bins, Balistreri and Beatty",shopping_pos,774.74,Tanya,Williams,F,566 Megan Well,Brownville,NY,13615,44.0577,-76.0196,1271,"Producer, radio",43.43576,-75.1439
+2019-12-28 13:18,fraud_Leffler-Goldner,personal_care,17.51,Kathleen,Nash,F,010 Salazar Walk,Cromona,KY,41810,37.1788,-82.695,502,Chief Financial Officer,37.205037,-83.112519
+2019-08-28 16:00,"fraud_Brown, Homenick and Lesch",health_fitness,74.2,Adam,Riddle,M,27718 Mason Bypass,Mount Saint Joseph,OH,45051,39.0965,-84.6431,177,Exhibition designer,39.020074,-84.512991
+2019-05-02 13:21,fraud_Ullrich Ltd,kids_pets,32.54,Samuel,Short,M,23383 Denise Pine Apt. 099,Sacramento,CA,95842,38.6865,-121.3494,757530,Soil scientist,38.49921,-122.258212
+2019-09-21 00:21,fraud_Howe Ltd,misc_pos,6.35,Andrea,Cruz,F,26572 Hodge Villages Suite 512,Mifflin,PA,17058,40.5553,-77.4001,1909,Mining engineer,40.830546,-77.30229
+2019-12-28 02:47,fraud_Cummerata-Jones,gas_transport,87.22,Ashley,Cabrera,F,94225 Smith Springs Apt. 617,Vero Beach,FL,32960,27.633,-80.4031,105638,"Librarian, public",28.120376,-80.946192
+2019-11-04 22:10,fraud_Pollich LLC,home,5.06,Joanne,Padilla,F,477 Alejandro Knolls Suite 828,Gardiner,OR,97441,43.7857,-124.1437,260,"Engineer, maintenance",44.565755,-123.814794
+2019-09-06 11:29,"fraud_Raynor, Reinger and Hagenes",gas_transport,60.37,Lori,Ramirez,F,4293 Ramirez Squares,Ranier,MN,56668,48.6031,-93.2977,136,Ceramics designer,48.171889,-92.95274
+2019-03-27 03:48,"fraud_Stehr, Jewess and Schimmel",misc_net,9.59,David,Rodriguez,M,821 Solis Points,Muskegon,MI,49440,43.2326,-86.2492,128715,Historic buildings inspector/conservation officer,43.931932,-87.13996
+2019-04-01 09:18,fraud_Cartwright-Harris,grocery_pos,221.68,Crystal,Gamble,F,899 Michele View Suite 960,Philadelphia,PA,19149,40.0369,-75.0664,1526206,Structural engineer,41.014037,-74.223282
+2019-02-16 03:40,"fraud_Cremin, Hamill and Reichel",misc_pos,30.53,Matthew,Huerta,M,622 Williams Trafficway,Ringwood,IL,60072,42.4048,-88.3054,928,Outdoor activities/education manager,42.392924,-89.3024
+2019-08-06 08:02,"fraud_Bernhard, Grant and Langworth",shopping_pos,36.85,David,Cole,M,7955 Allen Orchard Apt. 336,Springfield,GA,31329,32.3697,-81.3618,9034,"Therapist, occupational",32.426218,-80.707223
+2020-01-11 23:53,"fraud_Reichert, Rowe and Mraz",shopping_net,1021.93,Jeffrey,White,M,8617 Holmes Terrace Suite 651,Tuscarora,MD,21790,39.2667,-77.5101,100,"Production assistant, television",39.302537,-77.71329
+2019-04-07 23:08,fraud_Kuhn Group,food_dining,62.43,Alicia,Mitchell,F,125 Kristen Dale,Grand Ridge,FL,32442,30.7148,-85.021,3699,Art gallery manager,29.790653,-84.695574
+2019-04-06 16:12,"fraud_Eichmann, Hayes and Treutel",travel,5.12,Valerie,Clark,F,7402 West Ranch,Lowell,OR,97452,43.921,-122.7806,1420,Systems analyst,44.898684,-122.377576
+2019-12-26 20:53,"fraud_Turner, Ruecker and Parisian",misc_pos,2.22,Jennifer,Gonzalez,F,5517 Stacy Land,Jelm,WY,82063,41.0539,-106.0763,100,Public librarian,40.385287,-106.222228
+2019-09-15 13:03,fraud_Labadie LLC,personal_care,168.46,Tami,Forbes,F,5204 Robinson Plaza Suite 897,Barnstable,MA,2630,41.6983,-70.3001,1850,Counselling psychologist,42.317648,-71.241037
+2019-09-29 18:52,fraud_Bechtelar-Rippin,food_dining,20.67,William,Thompson,M,977 Rita Grove Apt. 000,Rock Tavern,NY,12575,41.4575,-74.1659,2258,Building surveyor,41.230357,-74.396857
+2019-01-26 03:32,"fraud_Jenkins, Hauck and Friesen",gas_transport,57.15,Steven,Brooks,M,2622 Reynolds Isle,Manley,NE,68403,40.9207,-96.168,206,Human resources officer,41.392753,-96.976461
+2019-04-20 23:52,"fraud_Ritchie, Bradtke and Stiedemann",travel,1.61,Erika,Mason,F,083 Karen Island Apt. 656,Goreville,IL,62939,37.575,-88.9655,3119,"Teacher, secondary school",36.612133,-88.286476
+2019-10-22 12:12,fraud_Goldner-Lemke,entertainment,22.45,Felicia,Mckee,F,84079 Thomas Burgs,Tomales,CA,94971,38.2427,-122.9145,337,Occupational psychologist,37.937628,-123.254398
+2019-07-21 22:35,"fraud_McLaughlin, Armstrong and Koepp",travel,2.03,Robert,Ashley,M,1250 Christopher Prairie Suite 016,Port Costa,CA,94569,38.046,-122.1866,198,Armed forces training and education officer,38.946739,-121.575685
+2019-09-25 18:20,fraud_Predovic Inc,shopping_net,664.34,Tammy,Ayers,F,1652 James Mews,Hinckley,OH,44233,41.2419,-81.7453,7646,Medical sales representative,41.616125,-82.688422
+2019-04-23 01:36,"fraud_Towne, Walker and Borer",grocery_net,15.61,James,Bishop,M,7055 Fernandez Estates Apt. 676,Cecilton,MD,21913,39.4015,-75.8654,663,Podiatrist,40.040847,-76.64902
+2019-05-20 12:35,"fraud_Denesik, Powlowski and Pouros",home,124.05,Eric,Preston,M,7020 Doyle Stream Apt. 951,Mesa,ID,83643,44.6255,-116.4493,129,Cartographer,45.284383,-115.480262
+2019-05-02 12:36,"fraud_Ritchie, Oberbrunner and Cremin",travel,959.7,Ruth,Fuller,F,37732 Joe Courts Apt. 752,Darien,GA,31305,31.3826,-81.4312,5989,Tax adviser,31.906338,-81.010605
+2019-10-17 07:16,"fraud_Kutch, Hermiston and Farrell",gas_transport,59.23,Jared,Velazquez,M,01479 Murray Circle,Matawan,NJ,7747,40.4109,-74.238,30770,Drilling engineer,39.515342,-73.835299
+2019-12-28 08:28,"fraud_Stroman, Hudson and Erdman",gas_transport,67.5,Jamie,Robinson,F,67089 Caitlin Meadow Apt. 905,Sturgis,MS,39769,33.357,-89.0473,1923,Medical physicist,33.118754,-89.498868
+2019-03-05 12:01,fraud_Heaney-Marquardt,entertainment,70.68,Joseph,Davis,M,941 Adam Stravenue,Nazareth,TX,79063,34.5444,-102.1069,686,Petroleum engineer,33.65823,-101.968167
+2019-08-21 05:31,fraud_Brekke and Sons,gas_transport,60.62,Tami,Forbes,F,5204 Robinson Plaza Suite 897,Barnstable,MA,2630,41.6983,-70.3001,1850,Counselling psychologist,41.695331,-71.169215
+2019-04-29 14:16,fraud_Nader-Maggio,personal_care,4.85,Danielle,Evans,F,76752 David Lodge Apt. 064,Breesport,NY,14816,42.1939,-76.7361,520,Psychotherapist,41.228222,-75.850609
+2019-10-25 17:01,fraud_Thiel-Thiel,entertainment,8.8,Pamela,Matthews,F,36659 Smith Club Apt. 080,Llano,NM,87543,36.1486,-105.6648,247,Architectural technologist,36.441928,-105.133334
+2019-06-13 16:03,fraud_Rau-Robel,kids_pets,38.34,Barbara,Norman,F,6278 Stephanie Unions,New York City,NY,10039,40.8265,-73.9383,1577385,Herbalist,40.853692,-73.271045
+2019-10-26 17:43,fraud_Crona and Sons,kids_pets,74.14,Larry,Williams,M,6274 David Oval Suite 725,Scarborough,ME,4074,43.5835,-70.3457,18760,Make,44.091406,-71.055229
+2019-05-15 23:35,fraud_Pouros-Haag,shopping_pos,4.43,Tammy,Ayers,F,1652 James Mews,Hinckley,OH,44233,41.2419,-81.7453,7646,Medical sales representative,41.383873,-82.578002
+2019-12-06 19:45,fraud_Auer LLC,personal_care,94.9,Kyle,Wright,M,610 Samantha Park Suite 149,Whittemore,IA,50598,43.0261,-94.4064,912,Optometrist,43.819493,-94.053555
+2019-06-30 01:16,fraud_Koepp-Parker,grocery_pos,120.52,Jerry,Robinson,M,212 Mary Stream,Arcadia,MI,49613,44.5232,-86.2061,680,"Designer, jewellery",44.528679,-86.471766
+2019-12-16 00:24,fraud_Schmitt Inc,gas_transport,50.59,Valerie,Davis,F,3861 Anderson Ramp Apt. 536,Drakes Branch,VA,23937,36.9688,-78.5615,1970,Energy engineer,37.758591,-77.970269
+2020-01-29 08:03,fraud_Murray-Smitham,grocery_pos,61.09,Adam,Santos,M,725 Jo Trace Apt. 102,Glendale,CA,91206,34.1556,-118.2322,172817,Advertising account planner,33.597658,-118.604813
+2019-03-07 18:16,fraud_Jacobi Inc,health_fitness,13.46,Sarah,Adams,F,5654 Peterson Land,Ridgeland,MS,39157,32.4122,-90.1207,24645,"Scientist, clinical (histocompatibility and immunogenetics)",32.303259,-90.121906
+2019-05-20 10:57,fraud_Flatley Group,misc_pos,39.27,Greg,Villarreal,M,2851 Foster Shoals,Schaefferstown,PA,17088,40.3087,-76.2963,823,Gaffer,39.872316,-76.626519
+2019-01-15 15:40,fraud_Lynch Ltd,shopping_pos,1.59,Charles,Moreno,M,838 Franklin Prairie Apt. 902,Key West,FL,33040,24.6557,-81.3824,32891,Town planner,25.406653,-80.690102
+2019-10-31 17:25,fraud_Boyer PLC,misc_pos,3.25,Janet,Turner,F,0925 Lang Extensions,Shields,ND,58569,46.1838,-101.2589,77,Film/video editor,45.384962,-101.843209
+2019-08-05 19:49,fraud_Abshire PLC,entertainment,138.35,Savannah,Lewis,F,537 Walker Freeway,North Tonawanda,NY,14120,43.0498,-78.851,45100,Ambulance person,42.435372,-78.267676
+2019-12-26 03:19,fraud_Rodriguez Group,gas_transport,80.32,Scott,Martin,M,7483 Navarro Flats,Freedom,WY,83120,43.0172,-111.0292,471,"Education officer, museum",43.003189,-111.324217
+2019-08-18 08:40,fraud_Kiehn Inc,grocery_pos,99.61,Rick,Martinez,M,062 Poole Hollow Apt. 815,Deadwood,SD,57732,44.3566,-103.6999,1979,Multimedia programmer,43.947665,-102.738662
+2019-05-03 00:19,"fraud_Bins, Balistreri and Beatty",shopping_pos,6.89,Susan,Washington,F,759 Erin Mount Suite 956,May,TX,76857,31.9571,-98.9656,1791,Corporate investment banker,32.429141,-99.276114
+2019-08-25 01:39,"fraud_Yost, Block and Koepp",misc_pos,10.15,Adriana,Harvey,F,715 Joy Prairie,Unionville,MO,63565,40.4815,-92.9951,3805,"Investment banker, corporate",40.585107,-93.718927
+2020-03-09 00:44,fraud_Harris Inc,gas_transport,9.6,Traci,Bridges,F,00378 Sarah Burgs Suite 106,Winnsboro,SC,29180,34.381,-81.109,14267,Solicitor,34.112606,-80.729163
+2019-12-31 09:36,fraud_Stiedemann Ltd,food_dining,44.32,Michael,Garner,M,0157 Samuel Mission Suite 379,South Richmond Hill,NY,11419,40.6868,-73.823,47211,Site engineer,40.269291,-74.147385
+2019-08-04 08:46,fraud_Jewess LLC,shopping_pos,7.13,Jessica,Jordan,F,071 Wise Trace,Coleharbor,ND,58531,47.5196,-101.2332,307,Make,48.123501,-101.277609
+2019-09-11 16:35,fraud_Morissette-Schaefer,personal_care,12.09,Kristina,Lewis,F,5449 Brandi Heights Apt. 111,Tulsa,OK,74130,36.2395,-95.9596,413574,Bookseller,36.382512,-95.198204
+2019-05-04 06:56,fraud_Barton Inc,grocery_pos,101.79,William,Jenkins,M,50614 Kevin Point,Harper,TX,78631,30.2816,-99.241,2395,"Pharmacist, community",29.832046,-98.716293
+2019-08-05 14:15,fraud_Little Ltd,kids_pets,51.02,Nathan,Mendoza,M,767 Adam Mill Apt. 115,Espanola,NM,87533,35.9866,-106.0654,18408,Historic buildings inspector/conservation officer,35.658675,-106.473283
+2019-05-23 02:33,fraud_Goodwin-Nitzsche,grocery_pos,310.24,Kyle,James,M,621 Smith Hollow Apt. 738,Topeka,KS,66616,39.0645,-95.6413,163415,Clinical cytogeneticist,38.583507,-96.312664
+2020-02-01 07:47,fraud_McDermott-Weimann,grocery_pos,117.37,Denise,Barnett,F,23220 Eaton Harbors,Kirby,OH,43330,40.813,-83.4196,118,Private music teacher,40.794286,-83.484236
+2019-04-24 05:21,fraud_O'Keefe-Hudson,grocery_pos,81.8,Christina,Eaton,F,3256 Brooks Field,Eldridge,AL,35554,33.9315,-87.6194,1186,Politician's assistant,33.262536,-87.597485
+2019-04-03 12:20,"fraud_Berge, Kautzer and Harris",personal_care,60.68,Kendra,King,F,154 Hernandez Keys,Smith River,CA,95567,41.9404,-124.1587,1930,Web designer,41.886797,-123.271246
+2020-03-02 14:28,fraud_Botsford PLC,home,58.75,William,Fitzgerald,M,715 Courtney Pike Suite 932,Keller,TX,76248,32.9276,-97.2489,95035,Probation officer,32.626307,-96.408693
+2019-07-21 19:16,fraud_Windler LLC,kids_pets,76.45,Michelle,Woods,F,952 Joseph Throughway,Munith,MI,49259,42.3703,-84.2485,2523,Geophysicist/field seismologist,42.399231,-84.794986
+2019-12-21 20:52,fraud_Jakubowski Inc,home,86.7,Ryan,Foster,M,03921 Cole Mission Suite 882,Hampton,FL,32044,29.8575,-82.1483,2060,Oncologist,30.834255,-82.823223
+2019-03-08 23:48,fraud_Barrows PLC,shopping_pos,986.52,Steven,Sanders,M,25955 Amy Via,Ozawkie,KS,66070,39.2136,-95.4404,2661,Theatre director,38.748828,-94.517574
+2019-11-17 02:05,fraud_Miller-Hauck,grocery_pos,181.62,Ashley,Cabrera,F,94225 Smith Springs Apt. 617,Vero Beach,FL,32960,27.633,-80.4031,105638,"Librarian, public",27.14519,-79.963913
+2019-05-11 02:27,fraud_Pfeffer and Sons,shopping_pos,65.73,Edward,Tapia,M,354 Gutierrez Gateway,Comfrey,MN,56019,44.1111,-94.9134,914,Health and safety adviser,44.704628,-94.612983
+2019-03-10 06:00,"fraud_Kutch, Hermiston and Farrell",gas_transport,64.29,Adam,Stark,M,0912 Mark Fields Apt. 080,Mc Veytown,PA,17051,40.5046,-77.7186,4653,Nutritional therapist,41.313513,-77.226446
+2019-12-09 00:23,"fraud_Yost, Block and Koepp",misc_pos,40.14,Matthew,Myers,M,4936 Michelle Points,Tower Hill,IL,62571,39.39,-88.9597,1532,Radio broadcast assistant,38.966411,-88.430471
+2019-02-05 19:30,fraud_Larkin Ltd,kids_pets,104.7,Jerry,Kelly,M,3539 Mckenzie Stream,Fairview,NJ,7022,40.817,-74.0,13835,"Programmer, multimedia",41.650723,-74.807214
+2019-05-03 18:12,"fraud_Armstrong, Walter and Gottlieb",food_dining,77.86,Donna,Moreno,F,32301 Albert River Suite 364,Ronceverte,WV,24970,37.7418,-80.4626,4575,Statistician,36.888011,-80.221578
+2019-09-23 22:38,fraud_Mosciski Group,travel,5.28,Raymond,Lloyd,M,5930 Rebecca Bridge Apt. 444,Paint Rock,AL,35764,34.7031,-86.3068,653,Paediatric nurse,35.578113,-85.470577
+2019-08-07 09:45,fraud_Lemke-Gutmann,shopping_net,4.67,Kyle,Simmons,M,8149 Harris Divide,Oklahoma City,OK,73134,35.6174,-97.5583,640470,Advertising copywriter,35.796052,-97.115033
+2020-02-11 13:18,fraud_Crona and Sons,kids_pets,46.87,Michael,Vargas,M,933 Martin Rapids,Desdemona,TX,76445,32.2819,-98.5673,407,Clothing/textile technologist,31.387689,-98.094114
+2020-01-06 18:28,fraud_Kub-Heaney,health_fitness,30.15,Ronald,Carson,M,870 Rocha Drive,Harrington Park,NJ,7640,40.9918,-73.98,4664,"Radiographer, diagnostic",40.150117,-74.955679
+2020-01-31 16:33,"fraud_Moore, Williamson and Emmerich",home,67.51,Stephanie,Hopkins,F,44089 Carrie Crossing Suite 954,Falls City,TX,78113,28.9814,-98.0156,2435,"Engineer, mining",28.4266,-97.132223
+2019-12-25 02:00,fraud_Huels-Hahn,gas_transport,77.72,Nathan,Mendoza,M,767 Adam Mill Apt. 115,Espanola,NM,87533,35.9866,-106.0654,18408,Historic buildings inspector/conservation officer,35.631102,-106.492989
+2019-01-20 14:04,fraud_Jast-McDermott,shopping_pos,459.39,Kimberly,Miller,F,75533 Tamara Valleys,Logan,IL,62856,37.9943,-88.9417,324,"Scientist, research (physical sciences)",38.555369,-88.685913
+2019-06-30 16:53,fraud_Sawayn PLC,shopping_pos,65.88,Jessica,Ward,F,72269 Elizabeth Field Apt. 132,Phoenix,AZ,85020,33.5623,-112.0559,1312922,Contractor,33.632484,-111.995142
+2019-01-27 18:03,"fraud_Langworth, Boehm and Gulgowski",shopping_net,1.02,Lauren,Torres,F,03030 White Lakes,Grandview,TX,76050,32.2779,-97.2351,5875,"Radiographer, therapeutic",31.588018,-96.642319
+2019-06-10 22:16,fraud_Morissette-Schaefer,personal_care,14.47,Joanne,Williams,F,3638 Marsh Union,Altonah,UT,84002,40.3207,-110.436,302,"Sales professional, IT",41.281561,-111.208433
+2019-10-24 14:37,fraud_Bednar PLC,kids_pets,65.98,Sarah,Foster,F,77872 Andrea Glen Apt. 543,Ford,VA,23850,37.1349,-77.7364,1051,Chief Operating Officer,36.464983,-76.967901
+2019-12-18 16:00,fraud_Stamm-Witting,shopping_net,991.74,Mark,Rivera,M,383 Contreras Hills Suite 658,Humble,TX,77338,30.0041,-95.2825,194500,Tax adviser,29.127633,-94.545702
+2019-11-09 20:51,fraud_Quitzon-Goyette,home,11.93,Anna,Logan,F,3522 Park Wells Suite 528,Cleveland,TX,77327,30.33,-95.0202,34153,Building surveyor,31.031336,-95.096614
+2019-08-31 10:14,"fraud_Streich, Dietrich and Barton",shopping_net,5.11,Cassandra,Nunez,F,9572 Austin Forge Suite 612,Clay Center,OH,43408,41.5686,-83.3632,269,Insurance underwriter,41.977026,-83.64977
+2019-07-14 14:41,"fraud_Armstrong, Walter and Gottlieb",food_dining,2.49,Carrie,Washington,F,6114 Adams Harbor Suite 096,Kingsford Heights,IN,46346,41.4802,-86.6919,1423,"Psychologist, forensic",41.550683,-86.802891
+2019-09-19 16:33,"fraud_O'Reilly, Mohr and Purdy",home,74.28,Lauren,Moreno,F,83719 Wilson Shore,Heislerville,NJ,8324,39.224,-74.9942,526,Exercise physiologist,39.776351,-74.231433
+2019-04-01 10:19,fraud_Cole PLC,grocery_pos,79.97,Kevin,Elliott,M,1852 Vincent Isle Suite 328,Newark Valley,NY,13811,42.2281,-76.1625,4354,Further education lecturer,42.334729,-76.428066
+2019-09-20 13:51,fraud_Christiansen-Gusikowski,misc_pos,4.87,Brian,Williams,M,32941 Krystal Mill Apt. 552,Titusville,FL,32780,28.5697,-80.8191,54767,Set designer,29.013046,-80.914663
+2019-05-14 08:17,"fraud_Rowe, Batz and Goodwin",grocery_pos,206.21,Debra,Stark,F,686 Linda Rest,Kilgore,TX,75662,32.3836,-94.8653,24536,Multimedia programmer,32.434331,-94.441572
+2019-10-20 01:18,"fraud_Mosciski, Gislason and Mertz",grocery_pos,108.83,Jeffrey,Lewis,M,24255 Bryan Square,Palermo,ND,58769,48.3396,-102.24,229,Administrator,48.029016,-101.40176
+2020-02-23 17:29,fraud_Nader-Maggio,personal_care,82.9,Christine,Burns,F,343 Hannah Parkway,Comfort,WV,25049,38.1372,-81.5962,630,Fine artist,38.322783,-81.826048
+2019-08-26 22:37,fraud_Schroeder Group,health_fitness,36.27,Denise,Barnett,F,23220 Eaton Harbors,Kirby,OH,43330,40.813,-83.4196,118,Private music teacher,41.432108,-84.353043
+2019-01-13 08:10,fraud_Stracke-Lemke,grocery_pos,99.54,William,Thomas,M,39227 Mcpherson Shoals,Lahoma,OK,73754,36.385,-98.0727,1078,Podiatrist,37.094371,-98.412253
+2019-05-19 13:30,"fraud_Zboncak, Rowe and Murazik",shopping_net,5.72,Marissa,Powell,F,474 Allen Haven,North Loup,NE,68859,41.4972,-98.7858,509,"Nurse, children's",40.501896,-99.321175
+2019-06-05 10:30,fraud_Cummings LLC,gas_transport,51.3,William,Johnson,M,50843 Vincent Mission,South Londonderry,VT,5155,43.1699,-72.8515,828,Scientific laboratory technician,42.519174,-72.362078
+2019-03-10 14:56,"fraud_Streich, Dietrich and Barton",shopping_net,8.44,Cristian,Jones,M,0423 Kirby Field Suite 623,Wilmette,IL,60091,42.0765,-87.7246,27020,Trade mark attorney,42.823188,-88.02096
+2019-08-18 11:41,fraud_Runolfsson and Sons,grocery_net,50.78,Ryan,Johnson,M,40178 Lisa Mission,Alva,WY,82711,44.6873,-104.4414,110,"Administrator, local government",45.555523,-104.603678
+2019-09-20 21:59,fraud_Botsford PLC,home,68.49,Margaret,Curtis,F,742 Oneill Shore,Florence,MS,39073,32.153,-90.1217,19685,Fine artist,32.922164,-89.640382
+2019-07-12 11:44,"fraud_Connelly, Reichert and Fritsch",gas_transport,39.95,Joshua,Mendoza,M,4215 Miranda Field Suite 326,Tallmansville,WV,26237,38.8564,-80.158,571,Accounting technician,38.505339,-79.443955
+2019-07-21 11:59,fraud_Auer-Mosciski,grocery_pos,75.93,Jared,Velazquez,M,01479 Murray Circle,Matawan,NJ,7747,40.4109,-74.238,30770,Drilling engineer,41.250339,-74.394442
+2019-10-28 01:02,fraud_Huels-Hahn,gas_transport,74.31,Ashley,Whitney,F,4038 Smith Avenue,Jones,AL,36749,32.5104,-86.8138,1089,Materials engineer,33.146118,-87.105674
+2019-02-14 08:02,fraud_Mohr-Bayer,shopping_net,81.9,Lance,Wagner,M,6003 Brady Shoal Apt. 449,Irwinton,GA,31042,32.8088,-83.174,1841,Film/video editor,32.359333,-83.111576
+2020-02-08 22:20,"fraud_Greenfelder, Bartoletti and Davis",misc_net,105.68,Ellen,Smith,F,285 George Lake,Beaver Falls,PA,15010,40.7687,-80.3592,28425,Podiatrist,41.441895,-80.596344
+2020-02-13 11:49,"fraud_Tillman, Dickinson and Labadie",gas_transport,22.75,James,Reese,M,26975 Richardson Mills Apt. 402,Sontag,MS,39665,31.6453,-90.1801,1196,"Librarian, academic",30.721537,-89.634976
+2020-01-20 22:36,"fraud_Becker, Harris and Harvey",personal_care,12.42,Mackenzie,Smith,F,7178 Willis Drive,Hooper,NE,68031,41.6414,-96.5232,1745,"Engineer, automotive",42.421542,-96.022728
+2019-12-30 16:04,fraud_Rau-Robel,kids_pets,79.24,Cassandra,Sanders,F,78117 George Mountains,Paauilo,HI,96776,20.0271,-155.3697,1490,"Scientist, research (maths)",20.903577,-154.8708
+2019-03-15 18:49,fraud_Smith-Stokes,misc_pos,1.59,Tina,Lawrence,F,12444 Jacob Pines,Nobleboro,ME,4555,44.0943,-69.4828,1643,Financial trader,44.876275,-70.315534
+2020-02-24 19:58,fraud_Labadie LLC,personal_care,116.62,Billy,Mcdonald,M,304 Ryan Port Suite 335,Camden,MO,64017,39.2048,-94.0259,464,Colour technologist,38.663852,-93.527345
+2019-09-03 16:47,"fraud_Reichert, Shanahan and Hayes",shopping_net,6.17,Gina,Grimes,F,444 Robert Mews,Clarks Mills,PA,16114,41.3851,-80.1752,606,Energy manager,40.486874,-79.959071
+2019-10-24 13:26,fraud_Mante Group,misc_net,8.81,John,Stevens,M,428 Morgan River,Hudson,NY,12534,42.247,-73.7552,17867,Travel agency manager,41.465009,-73.9796
+2020-02-14 05:08,fraud_Torp-Labadie,gas_transport,63.39,John,Hudson,M,886 Nicole Key,Stillwater,OK,74074,36.1043,-97.0609,55345,Cabin crew,35.837594,-96.337127
+2019-09-23 08:02,fraud_Kuphal-Bartoletti,misc_net,4.3,Eric,Preston,M,7020 Doyle Stream Apt. 951,Mesa,ID,83643,44.6255,-116.4493,129,Cartographer,45.60312,-116.997774
+2019-08-17 02:23,"fraud_Hoppe, Harris and Bednar",entertainment,100.2,Debra,Becker,F,384 Jonathan Hills,Iselin,NJ,8830,40.5716,-74.3167,18459,Emergency planning/management officer,41.463007,-75.223273
+2019-10-06 23:42,fraud_Kutch-Wilderman,home,77.99,Jeffrey,Lewis,M,24255 Bryan Square,Palermo,ND,58769,48.3396,-102.24,229,Administrator,48.964921,-102.760182
+2019-03-13 00:45,"fraud_Kovacek, Dibbert and Ondricka",grocery_pos,210.5,Kimberly,Rice,F,63991 Destiny Rue Apt. 651,Tyler,TX,75703,32.2768,-95.3031,144160,Sports development officer,31.833016,-94.746542
+2019-08-18 05:52,"fraud_Casper, Hand and Zulauf",grocery_pos,203.85,Jenna,Brooks,F,50872 Alex Plain Suite 088,Baton Rouge,LA,70808,30.4066,-91.1468,378909,"Designer, furniture",30.184172,-90.541431
+2019-02-04 00:45,fraud_Kunze Inc,grocery_pos,292.74,Christopher,Luna,M,242 Brian Mountain,Laredo,TX,78040,27.5155,-99.4986,248858,Video editor,28.338662,-99.84694
+2019-01-08 02:06,fraud_Skiles-Ankunding,grocery_net,66.15,Johnny,Bennett,M,321 Camacho Causeway,Boonton,NJ,7005,40.9115,-74.414,15269,"Psychologist, sport and exercise",40.58029,-74.153475
+2019-01-21 02:34,fraud_Harris Inc,gas_transport,9.18,Dorothy,Thomas,F,537 Rice Square Suite 040,Milford,OH,45150,39.1657,-84.233,31394,Hospital doctor,38.833889,-83.308515
+2020-01-05 21:36,"fraud_Metz, Russel and Metz",kids_pets,89.71,Stacy,Lambert,F,85430 Julie Trafficway Suite 792,Mulberry Grove,IL,62262,38.9311,-89.2463,1810,Race relations officer,38.774414,-89.537086
+2019-11-03 17:23,fraud_Swift PLC,kids_pets,47.39,Michelle,Rodriguez,F,1742 Brandon Squares Apt. 461,Ruidoso,NM,88355,33.3305,-105.6933,8874,Licensed conveyancer,32.864796,-105.605534
+2019-11-10 07:32,"fraud_Reichert, Huels and Hoppe",shopping_net,7.95,George,Smith,M,7377 Walton Extensions Apt. 979,Dallas,TX,75236,32.69,-96.9177,1263321,"Designer, interior/spatial",33.682732,-97.660657
+2019-08-01 04:32,"fraud_Hermiston, Russel and Price",food_dining,188.47,Steven,Faulkner,M,841 Cheryl Centers Suite 115,Farmington,NY,14425,42.958,-77.3083,10717,Cytogeneticist,43.387453,-78.263382
+2019-01-13 23:04,"fraud_Okuneva, Schneider and Rau",shopping_pos,3.46,Lisa,Lowe,F,574 David Locks Suite 207,Cottekill,NY,12419,41.8467,-74.1038,722,Comptroller,41.001047,-73.38545
+2020-03-10 12:33,fraud_Eichmann-Russel,misc_pos,125.2,Margaret,Curtis,F,742 Oneill Shore,Florence,MS,39073,32.153,-90.1217,19685,Fine artist,32.466578,-90.544298
+2019-05-03 01:35,"fraud_Goldner, Kovacek and Abbott",grocery_pos,197.25,Kristen,Hanson,F,26544 Andrea Glen,Goodrich,MI,48438,42.9147,-83.4845,6951,Learning disability nurse,43.685393,-83.831371
+2019-12-29 08:00,fraud_Kiehn Inc,grocery_pos,99.69,Lawrence,Frost,M,82448 Tucker Cliff,Kittery Point,ME,3905,43.0976,-70.7121,1780,Broadcast engineer,43.777265,-70.369787
+2019-07-17 14:19,fraud_Wuckert-Goldner,home,68.4,Krystal,Key,F,23142 Montoya Island Apt. 742,Corsica,PA,15829,41.1762,-79.1976,1274,Maintenance engineer,41.85082,-80.194644
+2020-01-08 11:04,"fraud_Raynor, Reinger and Hagenes",gas_transport,63.32,Karen,Johnson,F,4349 Anna Flat Suite 214,Haynes,AR,72341,34.8838,-90.7666,222,"Programmer, applications",35.796169,-90.275303
+2019-07-30 14:23,fraud_Kuhic LLC,shopping_net,257.3,Debbie,Hughes,F,0182 Owens Burgs Suite 480,Diamond,OH,44412,41.0935,-81.0425,2644,"Engineer, biomedical",42.061862,-81.989469
+2019-09-23 12:30,fraud_Torphy-Goyette,shopping_pos,312.88,Sara,Harris,F,597 Jenny Ford Apt. 543,Tupper Lake,NY,12986,44.232,-74.4905,6120,Chartered loss adjuster,44.123993,-74.34131
+2019-06-10 05:41,fraud_Gerlach Inc,shopping_net,105.39,Stanley,Mayo,M,3433 Jones Branch,Fiddletown,CA,95629,38.5234,-120.6763,832,Immigration officer,37.599106,-120.626715
+2019-03-04 12:07,fraud_Kassulke PLC,shopping_net,168.96,Shelby,Mitchell,F,974 Cindy Stream,Brandon,VT,5733,43.8065,-73.0882,5895,"Scientist, marine",43.499611,-73.463071
+2019-04-11 04:00,fraud_Bogisich Inc,grocery_pos,59.29,Larry,House,M,911 Sabrina Trafficway,Cochranton,PA,16314,41.5205,-80.0573,5507,Retail merchandiser,42.328368,-80.82882
+2019-05-03 16:30,fraud_Kassulke PLC,shopping_net,3.83,Jose,Vasquez,M,572 Davis Mountains,Lake Jackson,TX,77566,29.0393,-95.4401,28739,Futures trader,29.9803,-94.75005
+2019-11-14 20:17,"fraud_Cormier, Stracke and Thiel",entertainment,13.45,Steven,Walters,M,3206 Hall Divide Suite 282,Woodville,AL,35776,34.6689,-86.2296,3395,"Editor, commissioning",33.702427,-85.705067
+2019-08-24 16:54,fraud_Beer-Jast,kids_pets,71.42,Sally,Moore,F,835 Reese Views Suite 884,Hopkins,SC,29061,33.9349,-80.8449,13717,Chiropodist,33.236131,-81.134377
+2019-10-27 08:43,fraud_Boyer-Reichert,shopping_net,44.42,Mary,Rodriguez,F,8986 Fitzgerald Plains,Winslow,AR,72959,35.8312,-94.1187,2786,Musician,36.141481,-94.077617
+2019-12-08 14:44,fraud_Cummerata-Hilpert,entertainment,5.34,Andrew,Mcgee,M,4130 Tiffany Glen Apt. 562,San Antonio,TX,78248,29.5894,-98.5201,1595797,Exhibition designer,29.087807,-99.410584
+2020-02-03 08:49,fraud_Dooley-Thompson,misc_net,187.1,Raymond,Lloyd,M,5930 Rebecca Bridge Apt. 444,Paint Rock,AL,35764,34.7031,-86.3068,653,Paediatric nurse,33.896302,-86.341486
+2020-01-11 22:01,"fraud_Zemlak, Tillman and Cremin",personal_care,51.32,Jeffrey,Powers,M,38352 Parrish Road Apt. 652,North Augusta,SC,29860,33.6028,-81.9748,46944,Secondary school teacher,32.646412,-81.144914
+2019-12-01 03:19,"fraud_Romaguera, Cruickshank and Greenholt",shopping_net,886.5,Amanda,Jones,F,7320 Jennifer Forges,Queenstown,MD,21658,39.0026,-76.1424,3862,Maintenance engineer,38.456226,-77.102639
+2019-08-26 20:52,"fraud_Windler, Goodwin and Kovacek",home,165.68,Michelle,Anderson,F,28311 Dennis Trace,Albany,NY,12222,42.6853,-73.8253,151022,"Designer, textile",42.955753,-73.700965
+2019-12-08 09:59,fraud_Deckow-Dare,food_dining,63.32,Joseph,Moody,M,5901 Foster Pine,Kenner,LA,70062,29.9912,-90.2479,68211,"Engineer, petroleum",30.987605,-90.744468
+2019-12-18 23:54,"fraud_Hayes, Marquardt and Dibbert",misc_net,8.57,Sabrina,Johnson,F,320 Nicholson Orchard,Thompson,UT,84540,38.9999,-109.615,46,"Surveyor, minerals",38.833766,-109.642703
+2019-01-03 15:50,fraud_Wilkinson LLC,personal_care,11.39,Richard,Waters,M,7683 Natasha Way Apt. 945,Waukesha,WI,53186,42.9993,-88.2196,95015,"Therapist, occupational",42.545404,-88.540078
+2019-08-30 05:37,fraud_Emard Inc,gas_transport,28.52,Sharon,Powell,F,101 Carla Loop,Wendel,CA,96136,40.3406,-120.2824,104,"Teacher, adult education",39.934629,-121.009673
+2019-02-19 00:51,fraud_Ledner-Pfannerstill,gas_transport,55.18,Lisa,Mendez,F,44259 Beth Station Suite 215,Lahoma,OK,73754,36.385,-98.0727,1078,"Programme researcher, broadcasting/film/video",37.067443,-97.483603
+2019-06-16 16:35,fraud_O'Keefe-Wisoky,food_dining,89.31,Alan,Parsons,M,0547 Russell Ford Suite 574,Kirk,CO,80824,39.6171,-102.4776,207,Network engineer,38.748494,-102.149889
+2019-08-10 14:25,fraud_Auer-West,shopping_net,3.93,Dawn,Tucker,F,789 Herring Manors,Houston,TX,77007,29.7736,-95.4034,2906700,"Copywriter, advertising",29.374174,-94.701165
+2019-05-21 18:48,"fraud_Lang, Towne and Schuppe",kids_pets,34.52,Spencer,Williams,M,1145 Tony Drive Suite 080,Watertown,MN,55388,44.9595,-93.8482,5619,Licensed conveyancer,44.757128,-92.882428
+2019-07-29 22:44,"fraud_Okuneva, Schneider and Rau",shopping_pos,139.01,Meredith,Campbell,F,043 Hanson Turnpike,Hedrick,IA,52563,41.1826,-92.3097,1583,Geochemist,42.148732,-91.334415
+2019-07-19 15:34,fraud_Waelchi-Wolf,kids_pets,36.78,Casey,Howell,F,374 Christopher Ramp Suite 855,Blackville,SC,29817,33.3645,-81.2718,4913,Technical brewer,32.532432,-80.88236
+2019-10-27 15:45,fraud_Barton LLC,kids_pets,90.38,Charles,Copeland,M,92213 Lee Well,West Palm Beach,FL,33404,26.7832,-80.0638,459921,"Administrator, arts",25.899929,-79.816712
+2019-08-10 18:23,fraud_Schmeler-Howe,personal_care,6.01,Sabrina,Johnson,F,320 Nicholson Orchard,Thompson,UT,84540,38.9999,-109.615,46,"Surveyor, minerals",38.716275,-110.153333
+2019-11-02 21:37,"fraud_Feil, Hilpert and Koss",food_dining,46.54,Maria,Garcia,F,865 Thomas Village,Orangeburg,NY,10962,41.0442,-73.9609,5950,Records manager,41.489365,-74.017112
+2019-10-19 23:22,fraud_Kuhn LLC,shopping_pos,799.5,Kathleen,Thompson,F,199 Patterson Fords Apt. 132,Naples,FL,34112,26.1184,-81.7361,276002,"Pilot, airline",25.19252,-81.144391
+2019-09-01 01:12,fraud_Cummings LLC,gas_transport,83.53,David,Kirby,M,133 Alyssa Plains,Lolita,TX,77971,28.7724,-96.4793,911,Archaeologist,29.312596,-96.985338
+2019-11-25 18:04,fraud_Bode-Schuster,kids_pets,22.81,Joshua,Bryant,M,5452 Patricia Inlet Apt. 280,Nelson,NE,68961,40.201,-98.0684,732,Television/film/video producer,40.595819,-97.432316
+2019-05-19 10:01,fraud_Cummings Group,grocery_net,60.76,Karen,Ryan,F,82468 Michelle Village Suite 556,Joliet,IL,60432,41.5378,-88.0572,128354,"Teacher, secondary school",40.959095,-88.513414
+2019-12-12 22:29,"fraud_Conroy, Balistreri and Gorczany",health_fitness,12.15,Samuel,Farrell,M,428 Michael Tunnel Apt. 377,Cleveland,AL,35049,33.9778,-86.5598,3996,Aid worker,33.615624,-86.037489
+2020-01-27 16:21,fraud_Bode-Schuster,kids_pets,20.44,Danielle,Yu,F,5395 Colon Burgs Suite 037,Thrall,TX,76578,30.592,-97.2893,1766,Press sub,29.758805,-96.647715
+2019-09-09 11:44,fraud_Stracke-Lemke,grocery_pos,208.81,Savannah,Lewis,F,537 Walker Freeway,North Tonawanda,NY,14120,43.0498,-78.851,45100,Ambulance person,42.900374,-79.257857
+2020-01-25 09:29,fraud_Bernhard Inc,gas_transport,54.96,Karen,Johnson,F,4349 Anna Flat Suite 214,Haynes,AR,72341,34.8838,-90.7666,222,"Programmer, applications",35.651593,-91.760722
+2019-03-02 15:45,"fraud_Konopelski, Schneider and Hartmann",food_dining,64.29,Shawn,King,M,31493 Garcia Summit,Athena,OR,97813,45.8289,-118.4971,1302,Dealer,46.663591,-118.427784
+2019-08-26 06:01,fraud_Kling-Grant,grocery_net,32.09,Stacy,Lambert,F,85430 Julie Trafficway Suite 792,Mulberry Grove,IL,62262,38.9311,-89.2463,1810,Race relations officer,39.069213,-88.248084
+2019-10-12 22:14,fraud_Jewess LLC,shopping_pos,1006.51,Dorothy,Thomas,F,537 Rice Square Suite 040,Milford,OH,45150,39.1657,-84.233,31394,Hospital doctor,39.925188,-83.54889
+2019-10-27 00:31,"fraud_Harris, Gusikowski and Heaney",grocery_net,15.35,Amber,Lewis,F,6296 John Keys Suite 858,Pembroke Township,IL,60958,41.0646,-87.5917,2135,"Psychotherapist, child",41.128887,-86.654768
+2019-09-23 15:46,fraud_Beier and Sons,home,13.06,Gloria,Wallace,F,234 Bridges Wells Apt. 389,Center Tuftonboro,NH,3816,43.6849,-71.2551,1368,"Optician, dispensing",43.404286,-71.724614
+2019-05-24 07:48,fraud_Koelpin and Sons,misc_net,7.47,Jodi,Foster,F,551 Zachary Freeway,Bailey,NC,27807,35.8072,-78.0892,6629,Call centre manager,35.058363,-78.145086
+2019-11-30 08:20,"fraud_Robel, Cummerata and Prosacco",gas_transport,62.97,Ronald,Carson,M,870 Rocha Drive,Harrington Park,NJ,7640,40.9918,-73.98,4664,"Radiographer, diagnostic",40.35938,-74.870302
+2019-09-08 04:01,fraud_Schamberger-O'Keefe,grocery_pos,84.88,Mark,Rivera,M,383 Contreras Hills Suite 658,Humble,TX,77338,30.0041,-95.2825,194500,Tax adviser,29.204433,-95.522656
+2019-04-28 03:18,fraud_Volkman-Predovic,shopping_net,111.6,Stanley,Mayo,M,3433 Jones Branch,Fiddletown,CA,95629,38.5234,-120.6763,832,Immigration officer,39.422559,-120.897323
+2020-01-28 17:17,fraud_Bechtelar-Rippin,food_dining,59.81,Michael,Flores,M,70761 Fitzpatrick Brooks Suite 631,Saxon,WI,54559,46.4959,-90.4383,795,Television/film/video producer,46.736115,-90.800266
+2019-03-10 09:57,fraud_Welch Inc,misc_net,232.83,Lauren,Torres,F,03030 White Lakes,Grandview,TX,76050,32.2779,-97.2351,5875,"Radiographer, therapeutic",33.238147,-97.447817
+2019-10-31 13:25,"fraud_Dare, Casper and Bartoletti",kids_pets,5.55,Angela,Hodges,F,08236 Kim Hill,Indianapolis,IN,46254,39.849,-86.272,910148,Firefighter,40.528803,-85.353614
+2019-12-19 05:00,fraud_Barton Inc,grocery_pos,67.71,Thomas,Jenkins,M,93914 Gregory Via,Oakland,CA,94619,37.7878,-122.1884,381459,Barista,38.054507,-122.88269
+2019-05-16 09:55,"fraud_Heller, Gutmann and Zieme",grocery_pos,106.51,Joe,Howard,M,109 Brian Lights Apt. 504,Shippingport,PA,15077,40.6025,-80.3863,198,Secretary/administrator,41.092866,-80.640152
+2019-10-26 20:28,fraud_Morissette LLC,entertainment,93.26,Katherine,Tucker,F,670 Le Meadows Suite 250,Lakeland,FL,33811,27.9865,-82.0139,237282,Clothing/textile technologist,28.92179,-81.705764
+2019-05-29 16:09,fraud_Little Ltd,kids_pets,47.65,Joseph,Murray,M,42933 Ryan Underpass,Manderson,SD,57756,43.3526,-102.5411,1126,Volunteer coordinator,44.197477,-103.476324
+2019-05-04 14:00,fraud_Stark-Batz,entertainment,11.1,Shannon,Williams,F,9345 Spencer Junctions Suite 183,Alpharetta,GA,30009,34.077,-84.3033,165556,Prison officer,33.096113,-84.009076
+2019-03-11 05:05,fraud_Conroy-Cruickshank,gas_transport,38.8,Margaret,Williams,F,165 Jerry Meadows Suite 460,Surrency,GA,31563,31.6489,-82.1982,1324,"Engineer, technical sales",31.364243,-81.849745
+2019-07-10 19:37,fraud_Marvin-Lind,personal_care,8.64,Mary,Wall,F,2481 Mills Lock,Plainfield,NJ,7060,40.6152,-74.415,71485,Leisure centre manager,40.064419,-74.06505
+2020-03-05 19:19,fraud_Langworth LLC,personal_care,253.11,Kenneth,Edwards,M,3653 Ryan Crossroad,Andrews,IN,46702,40.8618,-85.6067,2304,Retail banker,40.034232,-84.621344
+2019-12-31 16:01,"fraud_Nienow, Ankunding and Collier",misc_pos,1.19,Richard,Carter,M,5097 Martin Ridges,Minneapolis,MN,55403,44.9673,-93.2828,1022298,Chemical engineer,45.511757,-93.245823
+2019-09-07 12:59,fraud_Beer-Jast,kids_pets,147.09,Jeffrey,Powers,M,38352 Parrish Road Apt. 652,North Augusta,SC,29860,33.6028,-81.9748,46944,Secondary school teacher,33.946223,-82.682676
+2019-02-02 23:51,fraud_Jewess LLC,shopping_pos,1032.13,Stacy,Villegas,F,20581 Pena Walks,Colorado Springs,CO,80951,38.8881,-104.6556,525713,Museum/gallery exhibitions officer,38.030463,-103.908932
+2019-08-05 18:03,"fraud_Effertz, Welch and Schowalter",entertainment,36.28,Michael,Fisher,M,401 Escobar Port,East Troy,WI,53120,42.8035,-88.4092,9679,"Engineer, production",42.385205,-87.49613
+2020-01-13 18:37,fraud_Harris Group,food_dining,35.26,Christopher,Gilbert,M,20937 Reed Lakes Apt. 271,Washington,DC,20012,38.9757,-77.0282,601723,"Optician, dispensing",38.663383,-76.824713
+2019-05-31 02:08,fraud_Pouros-Conroy,shopping_pos,2.25,Megan,Murphy,F,53696 Laura Radial,Holstein,NE,68950,40.4542,-98.6538,331,Telecommunications researcher,40.600631,-98.563212
+2019-11-20 01:05,fraud_Block Group,misc_pos,32.82,Joe,Howard,M,109 Brian Lights Apt. 504,Shippingport,PA,15077,40.6025,-80.3863,198,Secretary/administrator,41.542193,-80.36099
+2019-04-17 14:18,fraud_Reichel LLC,personal_care,49.57,Susan,Mills,F,005 Cody Estates,Louisville,KY,40202,38.2507,-85.7476,736284,Engineering geologist,38.878129,-84.835455
+2019-07-07 20:31,fraud_Hills-Boyer,personal_care,73.05,Jennifer,Banks,F,561 Perry Cove,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",35.575051,-80.4586
+2019-06-09 00:48,fraud_Cummings Group,grocery_net,43.43,Janet,Turner,F,0925 Lang Extensions,Shields,ND,58569,46.1838,-101.2589,77,Film/video editor,45.444631,-102.14764
+2019-09-10 05:18,fraud_Kiehn Inc,grocery_pos,134.34,Jeffrey,Vargas,M,478 Alexandria Mount,Bolton,NC,28423,34.3091,-78.3372,2290,"Engineer, biomedical",33.456102,-78.034824
+2019-07-29 10:20,fraud_Kemmer-Buckridge,misc_pos,128.24,Alicia,Hawkins,F,507 John Overpass Suite 424,Harwood,MD,20776,38.8582,-76.6145,3289,Quantity surveyor,39.461848,-75.876052
+2019-10-13 22:18,fraud_Lynch Ltd,shopping_pos,46.06,Crystal,Gamble,F,899 Michele View Suite 960,Philadelphia,PA,19149,40.0369,-75.0664,1526206,Structural engineer,40.482409,-74.688436
+2020-01-25 08:26,"fraud_Raynor, Feest and Miller",gas_transport,55.63,Samuel,Jenkins,M,43235 Mckenzie Views Apt. 837,Westport,KY,40077,38.4921,-85.4524,564,Pensions consultant,37.95414,-84.489892
+2020-01-12 15:57,"fraud_Haley, Batz and Auer",health_fitness,25.8,James,Leon,M,826 Benjamin Stravenue,Alexandria,VA,22311,38.832,-77.12,321490,"Scientist, biomedical",38.332513,-77.37972
+2019-12-03 06:17,fraud_Klocko LLC,misc_net,113.44,Diane,Smith,F,195 Murray Overpass Apt. 384,Winter,WI,54896,45.8327,-91.0144,1478,Neurosurgeon,45.243584,-90.131613
+2019-11-30 08:22,"fraud_Huel, Hammes and Witting",grocery_pos,76.48,Carol,Dillon,F,27479 Reeves Dale,Whaleyville,MD,21872,38.4121,-75.2811,718,Regulatory affairs officer,39.103737,-74.402231
+2019-01-03 23:41,fraud_Mohr-Bayer,shopping_net,1254.27,Jason,Murphy,M,542 Steve Curve Suite 011,Collettsville,NC,28611,35.9946,-81.7266,885,Soil scientist,36.105024,-80.963186
+2019-06-08 17:57,fraud_Jacobi and Sons,shopping_pos,383.35,Dorothy,Thomas,F,537 Rice Square Suite 040,Milford,OH,45150,39.1657,-84.233,31394,Hospital doctor,38.936579,-84.789271
+2019-11-18 17:13,fraud_Schumm PLC,shopping_net,226.32,Tammy,Davis,F,77663 Colleen Freeway,Moundsville,WV,26041,39.9148,-80.731,16183,Physiotherapist,40.236216,-80.265395
+2019-05-27 12:24,"fraud_Ruecker, Beer and Collier",shopping_net,102.92,Tara,Campbell,F,05050 Rogers Well Apt. 439,Rock Springs,WY,82901,41.606,-109.23,27971,Music therapist,42.301996,-108.311413
+2019-03-20 16:01,fraud_Schulist Ltd,food_dining,14.47,Breanna,Rodriguez,F,118 Cabrera Springs Apt. 105,Lanark Village,FL,32323,29.8826,-84.5964,217,Television production assistant,28.904244,-85.160502
+2019-07-16 12:54,fraud_Schoen-Quigley,kids_pets,35.96,Donna,Davis,F,6760 Donovan Lakes,Clayton,OK,74536,34.5906,-95.38,1760,Occupational psychologist,34.759865,-95.753963
+2019-08-24 17:11,"fraud_Haley, Batz and Auer",health_fitness,30.09,Valerie,Clark,F,7402 West Ranch,Lowell,OR,97452,43.921,-122.7806,1420,Systems analyst,44.145231,-123.498799
+2019-04-23 16:24,fraud_Terry-Huel,shopping_net,7.04,Ellen,Smith,F,285 George Lake,Beaver Falls,PA,15010,40.7687,-80.3592,28425,Podiatrist,40.941771,-80.24184
+2020-03-02 20:43,"fraud_Wuckert, Wintheiser and Friesen",home,134.88,Joseph,Moody,M,5901 Foster Pine,Kenner,LA,70062,29.9912,-90.2479,68211,"Engineer, petroleum",30.883699,-90.460198
+2019-09-22 14:13,"fraud_Roberts, Daniel and Macejkovic",kids_pets,32.07,Angela,West,F,9471 Wong Islands,Mansfield,OH,44902,40.7559,-82.5123,92985,Press photographer,41.456637,-81.650355
+2019-12-14 14:48,"fraud_Bahringer, Bergnaum and Quitzon",home,75.74,Dylan,Bonilla,M,2497 John Motorway Suite 922,Leetsdale,PA,15056,40.5662,-80.2099,1140,"Administrator, education",40.024902,-80.613932
+2019-01-20 23:18,fraud_Zboncak LLC,food_dining,96.66,Jared,Camacho,M,4257 Perez Mall,Canton,OH,44702,40.8027,-81.3739,192805,Building control surveyor,40.813693,-81.427239
+2019-02-04 00:33,"fraud_Daugherty, Pouros and Beahan",shopping_pos,3.46,Tanya,Williams,F,566 Megan Well,Brownville,NY,13615,44.0577,-76.0196,1271,"Producer, radio",44.973493,-76.539804
+2019-08-18 21:30,fraud_Johns Inc,entertainment,34.05,Martin,Ford,M,56812 Francis Courts,Corriganville,MD,21524,39.6967,-78.8031,626,Energy engineer,39.783993,-78.590981
+2019-06-12 04:27,fraud_Lockman Ltd,grocery_pos,82.57,Christopher,Patterson,M,16744 Campbell Wall Apt. 372,Timberville,VA,22853,38.6476,-78.7717,4367,Waste management officer,39.605239,-78.523326
+2019-03-08 04:18,fraud_Pagac LLC,shopping_pos,145.59,William,Thomas,M,39227 Mcpherson Shoals,Lahoma,OK,73754,36.385,-98.0727,1078,Podiatrist,36.672046,-97.228151
+2019-03-30 02:12,"fraud_Terry, Johns and Bins",misc_pos,32.65,Sara,Harris,F,597 Jenny Ford Apt. 543,Tupper Lake,NY,12986,44.232,-74.4905,6120,Chartered loss adjuster,44.008444,-74.060544
+2019-08-18 07:47,"fraud_Osinski, Ledner and Leuschke",grocery_pos,160.17,Terri,Bailey,F,508 Erin Mount,Daly City,CA,94015,37.6787,-122.478,107941,"Buyer, industrial",38.05429,-122.293931
+2019-04-10 09:02,fraud_Padberg-Welch,grocery_pos,59.97,Cristian,Jones,M,0423 Kirby Field Suite 623,Wilmette,IL,60091,42.0765,-87.7246,27020,Trade mark attorney,42.37979,-87.765547
+2019-09-16 01:14,"fraud_Larkin, Stracke and Greenfelder",entertainment,21.33,Benjamin,Robinson,M,0701 John Ranch,Portland,OR,97210,45.5303,-122.7033,841711,"Engineer, building services",45.01566,-123.081597
+2019-11-11 15:29,fraud_Bode-Rempel,kids_pets,42.6,Vincent,Richards,M,2064 Tyler Fork,Beasley,TX,77417,29.479,-95.9681,2457,Trading standards officer,28.54752,-96.528062
+2019-12-08 15:48,fraud_Bauch-Blanda,entertainment,19.44,Monica,Tucker,F,302 Christina Islands,Smiths Grove,KY,42171,37.0581,-86.1938,6841,"Therapist, sports",37.639235,-85.926153
+2019-09-26 00:54,"fraud_Osinski, Ledner and Leuschke",grocery_pos,90.05,Erica,Walker,F,084 Holmes Avenue Suite 206,Stayton,OR,97383,44.8021,-122.7624,9587,"Engineer, biomedical",45.267771,-122.630902
+2019-10-27 02:40,"fraud_Nitzsche, Kessler and Wolff",shopping_pos,117.99,John,Miller,M,153 Mccullough Springs Apt. 857,Lamberton,MN,56152,44.2378,-95.2739,1507,Land/geomatics surveyor,45.200503,-94.903412
+2020-03-06 20:38,fraud_Marvin-Lind,personal_care,43.3,Matthew,Russell,M,168 Michael Coves Suite 343,June Lake,CA,93529,37.7773,-119.0825,633,Health service manager,37.788933,-118.412394
+2019-04-05 19:50,"fraud_Hahn, Bahringer and McLaughlin",personal_care,51.41,Ruth,Fuller,F,37732 Joe Courts Apt. 752,Darien,GA,31305,31.3826,-81.4312,5989,Tax adviser,30.645562,-81.928313
+2019-12-02 15:40,fraud_Dibbert and Sons,entertainment,71.11,Brittany,Guerra,F,79209 Gary Dale,Colton,WA,99113,46.5901,-117.1692,761,Chief Marketing Officer,46.43697,-117.873915
+2019-10-06 16:16,fraud_Bernier and Sons,kids_pets,114.67,Richard,Vance,M,169 Shelia Knoll Suite 753,Zavalla,TX,75980,31.1569,-94.3871,2836,"Designer, jewellery",32.092509,-93.619186
+2019-12-08 19:19,fraud_Sporer-Keebler,personal_care,122.23,William,Cannon,M,43809 Kenneth Circles Suite 152,Union,WV,24983,37.5802,-80.5248,2443,Chartered public finance accountant,37.270562,-81.038186
+2019-12-20 17:53,fraud_Fisher Inc,shopping_net,6.59,Brianna,Foley,F,57256 Raymond Ports,Knoxville,TN,37932,35.9335,-84.1481,391389,"Designer, industrial/product",35.389454,-83.852283
+2019-12-13 05:30,fraud_Goyette Inc,shopping_net,3.45,Laura,Casey,F,6114 Moran Way,Steuben,ME,4680,44.4971,-67.9503,1131,Make,43.68457,-67.720043
+2019-12-24 21:27,"fraud_Bradtke, Torp and Bahringer",personal_care,1.68,Patricia,Mendoza,F,1683 Davidson Freeway,Mendon,UT,84325,41.71,-111.9817,2078,"Scientist, audiological",41.99531,-112.200463
+2019-06-03 15:21,fraud_Beier LLC,entertainment,99.28,Jesse,Roberts,M,8415 Vaughn Squares Apt. 788,Acworth,NH,3601,43.196,-72.3001,477,Naval architect,43.201594,-71.624423
+2020-02-12 13:12,"fraud_Torp, Muller and Borer",health_fitness,17.01,Terrance,Mckinney,M,42965 Christopher Fords Suite 659,Norman,AR,71960,34.4596,-93.6743,1383,Magazine features editor,34.98355,-93.140278
+2019-08-30 17:44,fraud_Gaylord-Powlowski,home,41.35,Nicholas,Mcmahon,M,2123 Jonathan Falls Suite 753,Heiskell,TN,37754,36.115,-84.0438,4729,"Geologist, wellsite",35.55341,-83.575073
+2019-03-29 15:22,fraud_Kuphal-Toy,food_dining,88.8,Mary,Lewis,F,118 Justin Extension,Bay Minette,AL,36507,30.8635,-87.7644,19090,Science writer,31.156043,-87.456472
+2019-07-21 18:15,fraud_Baumbach Ltd,personal_care,3.08,Taylor,Khan,F,658 Diane Glen Apt. 677,North Washington,PA,16048,41.0472,-79.8089,139,Patent attorney,41.363706,-79.759799
+2020-02-19 15:21,fraud_Schaefer Ltd,kids_pets,17.17,Amy,Garrett,F,6014 Thomas Throughway,Trenton,TX,75490,33.4235,-96.3398,2211,"Investment banker, operational",32.690279,-96.089799
+2019-09-14 02:47,"fraud_Christiansen, Goyette and Schamberger",gas_transport,16.33,Christine,Davis,F,736 Moss Motorway Suite 549,Humboldt,AZ,86329,34.5189,-112.2523,1179,"Civil engineer, contracting",34.085224,-112.885194
+2019-07-27 18:31,fraud_Kovacek Ltd,travel,7.98,Samuel,Johnston,M,16285 Jessica Lights,Birmingham,AL,35229,33.4629,-86.7904,493806,Musician,34.461466,-87.415836
+2019-05-20 04:15,"fraud_Harris, Gusikowski and Heaney",grocery_net,54.83,Lauren,Butler,F,030 Seth Divide Suite 355,Tulsa,OK,74131,36.0557,-96.0602,413574,"Teacher, special educational needs",35.857535,-96.581894
+2019-12-16 23:00,"fraud_Heathcote, Yost and Kertzmann",shopping_net,2.06,Victoria,Fleming,F,2807 Parker Station Suite 080,Stanchfield,MN,55080,45.6675,-93.2433,2607,"Lecturer, further education",44.844631,-93.669994
+2019-07-03 20:50,fraud_Fadel Inc,health_fitness,223.51,Justin,Bell,M,5323 Walker Island,Pittsburgh,PA,15217,40.4308,-79.9205,687276,"Scientist, marine",40.793439,-79.678421
+2019-07-22 13:11,fraud_Jacobi and Sons,shopping_pos,126.36,Craig,Dunn,M,721 Jacqueline Brooks,New Boston,IL,61272,41.2153,-90.9879,1504,Manufacturing engineer,42.139224,-91.716032
+2019-04-19 23:58,fraud_Connelly-Carter,home,39.87,Janet,Turner,F,0925 Lang Extensions,Shields,ND,58569,46.1838,-101.2589,77,Film/video editor,45.709485,-100.658148
+2020-02-27 15:10,fraud_Schulist Ltd,food_dining,71.06,David,Serrano,M,4739 Martin Common,Zaleski,OH,45698,39.283,-82.3977,341,Accounting technician,39.762918,-81.961167
+2019-12-13 09:27,fraud_Heathcote LLC,shopping_net,111.12,Wayne,Marsh,M,172 Leonard Island,Dumont,CO,80436,39.7532,-105.6356,565,Mental health nurse,38.951486,-106.262367
+2019-11-17 17:14,fraud_Wuckert-Goldner,home,55.08,Debbie,Hughes,F,0182 Owens Burgs Suite 480,Diamond,OH,44412,41.0935,-81.0425,2644,"Engineer, biomedical",41.616134,-81.888988
+2019-07-05 13:12,fraud_Buckridge PLC,misc_pos,1.85,Monica,Tucker,F,302 Christina Islands,Smiths Grove,KY,42171,37.0581,-86.1938,6841,"Therapist, sports",36.415062,-86.256986
+2019-08-03 15:56,fraud_Lynch-Wisozk,home,77.31,Rita,Myers,F,75703 Hernandez Corner Suite 348,Tampa,FL,33620,28.06,-82.4079,717255,Waste management officer,27.357433,-83.379774
+2020-02-04 07:36,fraud_Strosin-Cruickshank,grocery_pos,193.47,Sarah,Clark,F,25961 Beverly Union Apt. 042,North Wilkesboro,NC,28659,36.2017,-81.1286,21134,Dispensing optician,36.330063,-80.873455
+2020-03-02 16:59,fraud_Lesch Ltd,shopping_pos,9.67,Judy,Hogan,F,4970 Michelle Burgs,Brooklyn,NY,11217,40.6816,-73.9798,2504700,Medical sales representative,41.05149,-73.176292
+2019-03-16 02:45,fraud_Bins-Rice,gas_transport,61.75,Michelle,Anderson,F,28311 Dennis Trace,Albany,NY,12222,42.6853,-73.8253,151022,"Designer, textile",41.991554,-73.132433
+2019-10-16 05:31,fraud_Kilback and Sons,entertainment,1.2,Bridget,Bowen,F,49120 Regina Island Apt. 170,Port Saint Lucie,FL,34953,27.2625,-80.3793,181438,Primary school teacher,26.974004,-81.076864
+2019-07-08 23:44,fraud_Torphy-Kertzmann,health_fitness,20.79,Joseph,Gonzalez,M,319 Wendy Fort Suite 179,Murfreesboro,TN,37132,35.8596,-86.421,158701,"Journalist, newspaper",36.4414,-86.907544
+2020-01-28 14:32,fraud_Kuhn Group,food_dining,64.54,Christopher,Rodgers,M,30587 Fox Shores Apt. 627,Fenelton,PA,16034,40.8555,-79.7372,2054,Communications engineer,41.729948,-80.032979
+2019-04-07 04:45,"fraud_Goyette, Howell and Collier",shopping_pos,98.83,David,Rogers,M,265 Mullen Park Apt. 307,Summerfield,NC,27358,36.2245,-79.8901,14075,"Buyer, industrial",36.442204,-79.714529
+2019-11-02 15:33,fraud_Beier-Hyatt,shopping_pos,7.66,Brenda,Perez,F,033 Tara Brook Suite 523,Coyle,OK,73027,35.8985,-97.2607,1493,Amenity horticulturist,35.891411,-97.547798
+2019-07-25 19:30,fraud_Leannon-Nikolaus,travel,7.39,Steven,Sanders,M,25955 Amy Via,Ozawkie,KS,66070,39.2136,-95.4404,2661,Theatre director,39.924064,-94.894459
+2019-06-23 14:58,"fraud_Torp, Muller and Borer",health_fitness,32.76,Rachel,Villarreal,F,250 Carrie Throughway,University,MS,38677,34.3396,-89.5736,4198,Curator,34.720801,-90.381086
+2019-02-25 03:35,fraud_Rodriguez Group,gas_transport,60.27,Teresa,Clark,F,1323 Derek Mission,Noonan,ND,58765,48.8856,-103.0098,248,Industrial/product designer,49.729541,-102.831845
+2019-05-03 17:15,fraud_Kihn-Schuster,food_dining,21.7,Jeffrey,Munoz,M,836 Stephanie Union,Cedar,MI,49621,44.8605,-85.8138,3096,"Social research officer, government",45.211645,-85.858724
+2019-02-28 16:29,fraud_Quitzon-Goyette,home,68.29,Curtis,Young,M,4319 Watson Shoals Suite 658,Falconer,NY,14733,42.1239,-79.1895,3833,Metallurgist,42.245653,-78.333988
+2019-10-08 02:20,fraud_Cummings Group,grocery_net,33.95,Margaret,Ray,F,927 Cummings Manor Suite 318,Greendale,WI,53129,42.9373,-87.9943,13973,Logistics and distribution manager,42.716138,-88.523017
+2019-07-10 04:02,fraud_Cartwright-Harris,grocery_pos,50.38,James,Cooper,M,663 Ramirez Trace Apt. 951,Huntsville,AL,35811,34.7789,-86.5438,190178,Television production assistant,34.695547,-86.989441
+2019-04-08 01:36,fraud_Bradtke PLC,grocery_pos,339.61,Cesar,Smith,M,901 Ariel Points,Jefferson,NY,12093,42.4999,-74.6117,1666,Diagnostic radiographer,42.855039,-74.005069
+2019-08-11 07:11,fraud_Padberg-Welch,grocery_pos,69.58,Adam,Stark,M,0912 Mark Fields Apt. 080,Mc Veytown,PA,17051,40.5046,-77.7186,4653,Nutritional therapist,40.705703,-76.85464
+2019-01-31 23:52,"fraud_Douglas, Schneider and Turner",shopping_pos,1129.56,Margaret,Lam,F,6911 Nicholas Keys Apt. 237,Armagh,PA,15920,40.4603,-79.0097,922,Early years teacher,40.84034,-78.027854
+2019-09-01 13:09,fraud_Jacobi Inc,health_fitness,66.31,Daniel,Graham,M,28223 Ward Summit Apt. 664,Arvada,CO,80005,39.8422,-105.1097,122111,Hotel manager,40.587323,-104.915917
+2020-02-22 23:32,"fraud_Mosciski, Ziemann and Farrell",shopping_net,126.2,Kenneth,Sanchez,M,0110 Ashley Forest,Tekoa,WA,99033,47.2271,-117.0819,895,Clothing/textile technologist,46.237324,-117.864399
+2019-10-15 23:24,fraud_Berge-Ullrich,home,84.39,George,Smith,M,7377 Walton Extensions Apt. 979,Dallas,TX,75236,32.69,-96.9177,1263321,"Designer, interior/spatial",32.517826,-96.017848
+2019-05-02 16:17,fraud_Hills-Boyer,personal_care,58.56,Michael,Gross,M,230 Ryan Tunnel Apt. 025,Fulton,OH,43321,40.4971,-82.8342,267,Facilities manager,40.34689,-82.148152
+2019-05-18 05:56,"fraud_Lehner, Mosciski and King",misc_net,1.44,Justin,Fowler,M,5569 Phillips Neck Apt. 003,Coffeeville,MS,38922,33.9215,-89.6782,3451,Financial trader,33.569919,-89.415154
+2019-12-17 14:12,"fraud_O'Reilly, Mohr and Purdy",home,84.98,Ryan,Foster,M,03921 Cole Mission Suite 882,Hampton,FL,32044,29.8575,-82.1483,2060,Oncologist,30.772343,-83.088265
+2019-06-18 01:46,"fraud_Stokes, Christiansen and Sipes",grocery_net,93.76,Tammy,Ayers,F,1652 James Mews,Hinckley,OH,44233,41.2419,-81.7453,7646,Medical sales representative,40.55956,-81.031707
+2019-04-25 12:06,fraud_Torp-Lemke,misc_pos,292.26,Kenneth,Sanchez,M,0110 Ashley Forest,Tekoa,WA,99033,47.2271,-117.0819,895,Clothing/textile technologist,46.596207,-117.998993
+2019-05-11 22:27,fraud_Weimann-Lockman,kids_pets,8.79,Ana,Mccormick,F,4503 Patricia Route,Meridian,ID,83646,43.6498,-116.4306,84106,Intelligence analyst,43.742829,-116.519645
+2019-12-07 15:42,"fraud_Schiller, Blanda and Johnson",home,35.18,Felicia,Mckee,F,84079 Thomas Burgs,Tomales,CA,94971,38.2427,-122.9145,337,Occupational psychologist,37.931273,-123.620117
+2019-12-04 13:33,fraud_Kerluke-Abshire,shopping_net,7.79,Marissa,Powell,F,474 Allen Haven,North Loup,NE,68859,41.4972,-98.7858,509,"Nurse, children's",41.539048,-99.124712
+2019-09-06 18:28,"fraud_Runte, Green and Emard",health_fitness,40.08,Timothy,Simmons,M,1049 John Ports Suite 057,Newberg,OR,97132,45.3099,-122.9685,28278,Research scientist (physical sciences),45.261267,-123.426715
+2019-07-27 11:08,"fraud_Tillman, Fritsch and Schmitt",misc_net,12.27,Katherine,Tucker,F,670 Le Meadows Suite 250,Lakeland,FL,33811,27.9865,-82.0139,237282,Clothing/textile technologist,27.052634,-82.195462
+2019-02-09 14:39,fraud_Kris-Padberg,shopping_pos,130.69,David,Bonilla,M,82073 Jessica Camp,West Green,GA,31567,31.6143,-82.7243,782,Audiological scientist,31.975285,-83.392066
+2019-02-12 17:01,"fraud_Klocko, Runolfsdottir and Breitenberg",health_fitness,75.03,Louis,Fisher,M,45654 Hess Rest,Fort Washakie,WY,82514,43.0048,-108.8964,1645,Freight forwarder,42.535846,-108.597189
+2019-05-13 19:02,fraud_Hills-Boyer,personal_care,53.7,Mary,Williams,F,00315 Ashley Valleys,Burrton,KS,67020,38.0261,-97.6666,1689,Gaffer,38.699759,-96.696271
+2019-10-09 10:51,fraud_O'Keefe-Hudson,grocery_pos,116.19,Ana,Howell,F,4664 Sanchez Common Suite 930,Bradley,SC,29819,34.0326,-82.2027,1523,Research scientist (physical sciences),33.151785,-82.700337
+2019-10-13 13:35,fraud_Kilback LLC,food_dining,9.3,Robert,Williams,M,09419 Lewis Rapids,Bay City,MI,48706,43.6088,-83.953,67858,Water quality scientist,42.738443,-83.15382
+2019-08-15 17:28,fraud_Ruecker-Mayert,kids_pets,26.72,Nicholas,Mcmahon,M,2123 Jonathan Falls Suite 753,Heiskell,TN,37754,36.115,-84.0438,4729,"Geologist, wellsite",35.301822,-83.225548
+2019-11-03 16:17,fraud_Dickinson Ltd,personal_care,282.63,Emily,Hall,F,8851 Reese Neck,Basye,VA,22810,38.8089,-78.7776,863,"Engineer, mining",38.884856,-78.411302
+2019-02-14 23:21,"fraud_Labadie, Treutel and Bode",shopping_net,1063.4,Gregory,Wallace,M,27203 Darrell Landing,Saint James City,FL,33956,26.529,-82.0916,3776,Sport and exercise psychologist,27.478063,-81.701983
+2019-01-21 18:26,fraud_Graham and Sons,health_fitness,2.26,Justin,Carter,M,853 Miller Bypass Suite 802,Broomfield,CO,80021,39.8854,-105.1139,92337,"Engineer, electronics",39.024239,-105.077394
+2019-06-26 15:04,fraud_Schroeder Group,health_fitness,22.58,Brenda,Perez,F,033 Tara Brook Suite 523,Coyle,OK,73027,35.8985,-97.2607,1493,Amenity horticulturist,35.93012,-97.24886
+2020-02-08 20:41,fraud_Stoltenberg-Beatty,shopping_pos,2.37,Amanda,Smith,F,180 Graves Shore,Scotia,SC,29939,32.6786,-81.2455,302,Magazine features editor,32.36335,-81.682587
+2019-12-15 14:42,fraud_Weber and Sons,food_dining,2.97,Dawn,Gray,F,9486 Joel Common Suite 554,Topeka,KS,66618,39.1329,-95.7023,163415,Secondary school teacher,39.349285,-95.879848
+2019-05-23 13:29,fraud_Ruecker-Mayert,kids_pets,28.24,Margaret,Gibson,F,382 Williams Stream Suite 197,Scotland,MD,20687,38.0828,-76.3477,313,Insurance underwriter,38.210268,-76.454903
+2019-03-17 16:34,fraud_Bahringer-Streich,food_dining,104.75,William,Thompson,M,977 Rita Grove Apt. 000,Rock Tavern,NY,12575,41.4575,-74.1659,2258,Building surveyor,41.687919,-74.836804
+2019-12-05 23:25,fraud_Dietrich-Fadel,health_fitness,52.26,Shelby,Mitchell,F,974 Cindy Stream,Brandon,VT,5733,43.8065,-73.0882,5895,"Scientist, marine",43.079226,-73.117663
+2019-07-31 19:58,"fraud_Kuhic, Bins and Pfeffer",shopping_net,3.85,Jessica,Werner,F,4529 Cannon Alley,Center Point,WV,26339,39.4125,-80.6352,255,Chief Executive Officer,39.622695,-80.057839
+2019-12-25 08:14,fraud_Hermann-Gaylord,misc_pos,2.49,Mark,Brown,M,8580 Moore Cove,Wales,AK,99783,64.7556,-165.6723,145,"Administrator, education",64.522696,-165.540025
+2019-04-21 02:41,fraud_Koss and Sons,gas_transport,67.18,James,Hunt,M,7369 Gabriel Tunnel,Pointe Aux Pins,MI,49775,45.7549,-84.447,95,Electrical engineer,45.732851,-84.144707
+2019-03-15 02:37,fraud_Rutherford-Mertz,grocery_pos,231.99,Donna,Moreno,F,32301 Albert River Suite 364,Ronceverte,WV,24970,37.7418,-80.4626,4575,Statistician,37.782521,-80.046291
+2019-01-31 19:37,"fraud_McCullough, Hudson and Schuster",food_dining,57.62,Thomas,Cross,M,7566 Thompson Creek Apt. 827,Elkhart,IA,50073,41.8114,-93.4855,1195,Trading standards officer,41.486933,-93.966561
+2019-02-25 07:31,fraud_Bogisich Inc,grocery_pos,184.78,Michelle,Woods,F,952 Joseph Throughway,Munith,MI,49259,42.3703,-84.2485,2523,Geophysicist/field seismologist,42.924452,-84.507821
+2019-03-04 02:51,fraud_Kemmer-Reinger,grocery_net,30.44,James,Greene,M,082 Hernandez Bypass Apt. 886,Quanah,TX,79252,34.2956,-99.7494,3202,"Librarian, public",34.309467,-100.387367
+2019-02-08 12:27,fraud_Hamill-D'Amore,health_fitness,35.91,Karen,Gordon,F,543 Ware Path Apt. 593,Utica,MO,64686,39.7417,-93.6289,271,Land/geomatics surveyor,38.903593,-94.586028
+2020-01-03 22:15,fraud_Thiel-Thiel,entertainment,40.92,Justin,Bell,M,5323 Walker Island,Pittsburgh,PA,15217,40.4308,-79.9205,687276,"Scientist, marine",41.249159,-80.503689
+2020-01-11 23:46,"fraud_Prosacco, Kreiger and Kovacek",home,187.68,Olivia,Stephenson,F,292 Cassidy Oval,Lowville,NY,13367,43.7893,-75.4156,8830,Theme park manager,44.01539,-76.044483
+2019-05-29 16:16,fraud_Berge-Hills,kids_pets,52.68,Sarah,Bell,F,6963 Russell Causeway Suite 231,Galatia,IL,62935,37.8274,-88.6235,1943,"Restaurant manager, fast food",37.16648,-87.953441
+2019-12-10 11:45,"fraud_Watsica, Haag and Considine",shopping_pos,6.9,Douglas,Smith,M,85932 Marc Throughway Apt. 080,Knowlesville,NY,14479,43.2363,-78.3138,275,TEFL teacher,43.087188,-79.303551
+2019-11-14 11:29,fraud_Block Group,misc_pos,372.84,Mary,Juarez,F,35440 Ryan Islands,North Prairie,WI,53153,42.9385,-88.395,2328,Applications developer,43.847065,-88.548747
+2019-04-09 14:49,"fraud_Langosh, Wintheiser and Hyatt",food_dining,34.19,Rebecca,Obrien,F,5619 Mendoza Inlet,Juliette,GA,31046,33.1194,-83.8235,3343,Theatre manager,33.159346,-82.985807
+2019-06-06 04:19,fraud_Stracke-Lemke,grocery_pos,61.2,Nicholas,Mcmahon,M,2123 Jonathan Falls Suite 753,Heiskell,TN,37754,36.115,-84.0438,4729,"Geologist, wellsite",35.822931,-84.222457
+2019-01-25 22:45,fraud_Torphy-Goyette,shopping_pos,1172.01,Ryan,Anderson,M,254 Webster Harbor,Waukau,WI,54980,43.9886,-88.7712,149,"Engineer, building services",43.040053,-89.274051
+2019-05-18 13:40,"fraud_Moore, Williamson and Emmerich",home,22.93,Alyssa,Morgan,F,622 Robin Run Suite 764,Gadsden,AL,35901,34.048,-85.9246,67082,Physiological scientist,34.219683,-85.759088
+2019-02-03 12:01,fraud_Grimes LLC,entertainment,79.32,Joe,Howard,M,109 Brian Lights Apt. 504,Shippingport,PA,15077,40.6025,-80.3863,198,Secretary/administrator,39.877998,-80.936219
+2019-09-15 14:15,fraud_Prosacco LLC,personal_care,13.47,Carrie,Washington,F,6114 Adams Harbor Suite 096,Kingsford Heights,IN,46346,41.4802,-86.6919,1423,"Psychologist, forensic",40.653674,-86.742601
+2019-05-13 10:39,fraud_Kutch Group,grocery_net,54.53,Daniel,Escobar,M,61390 Hayes Port,Romulus,MI,48174,42.2203,-83.3583,31515,Police officer,42.202451,-83.329302
+2019-01-01 20:39,"fraud_Wuckert, Wintheiser and Friesen",home,122.8,Shelby,Mitchell,F,974 Cindy Stream,Brandon,VT,5733,43.8065,-73.0882,5895,"Scientist, marine",42.825884,-72.188103
+2019-05-04 22:36,fraud_Mohr Inc,shopping_pos,830.2,Heather,Stanton,F,445 Jerry Lights Apt. 081,Republic,MI,49879,46.368,-87.9938,1038,Armed forces training and education officer,47.239598,-87.048548
+2019-12-21 17:11,fraud_Ernser-Feest,home,158.89,Mark,Wood,M,854 Walker Dale Suite 488,Bowdoin,ME,4287,44.0575,-69.9656,3224,"Engineer, electronics",43.660793,-69.648233
+2019-06-04 19:43,fraud_Abshire PLC,entertainment,47.69,Tara,Richards,F,4879 Cristina Station,Keisterville,PA,15449,39.9636,-79.7853,184,Systems developer,40.114738,-79.335904
+2019-03-25 21:22,fraud_Parker-Kunde,personal_care,38.91,Kristina,Lewis,F,5449 Brandi Heights Apt. 111,Tulsa,OK,74130,36.2395,-95.9596,413574,Bookseller,36.327961,-95.77201
+2019-03-18 11:05,fraud_Bins-Rice,gas_transport,73.73,Shannon,Bell,F,2918 David Spurs,Georgetown,MN,56546,47.0999,-96.727,346,"Research officer, trade union",46.160371,-96.9828
+2020-01-08 19:39,fraud_Friesen Ltd,health_fitness,7.56,Dorothy,Zuniga,F,77321 Ford Via,Moriches,NY,11955,40.8095,-72.8229,3285,"Research officer, trade union",41.232315,-73.695057
+2019-09-02 08:06,"fraud_Tromp, Kerluke and Glover",grocery_net,82.13,Natasha,Mclaughlin,F,8699 Lindsay Ford Apt. 486,Napa,CA,94558,38.4549,-122.2564,94014,Airline pilot,38.515484,-121.78463
+2020-01-20 13:16,fraud_Altenwerth-Kilback,home,23.4,Tanya,Williams,F,566 Megan Well,Brownville,NY,13615,44.0577,-76.0196,1271,"Producer, radio",44.559159,-76.408276
+2019-12-09 04:13,fraud_Hackett-Lueilwitz,grocery_pos,145.18,Mckenzie,Brooks,F,3872 Matthew Skyway,Paris,MS,38949,34.1992,-89.382,297,"Administrator, local government",34.204125,-89.427389
+2019-04-18 12:01,fraud_Schaefer Ltd,kids_pets,22.78,Philip,Hart,M,97405 Vazquez Plains,Montgomery,AL,36111,32.3374,-86.2715,214703,"Chemist, analytical",33.037727,-85.617194
+2019-12-29 04:54,fraud_Herman Inc,misc_pos,23.94,Jessica,Terry,F,6412 Elizabeth Gardens Suite 633,Maysville,KY,41056,38.6207,-83.8067,14228,Advertising account executive,37.792269,-84.555492
+2019-05-05 18:26,fraud_Mayert Group,shopping_pos,1.99,Mark,Wood,M,854 Walker Dale Suite 488,Bowdoin,ME,4287,44.0575,-69.9656,3224,"Engineer, electronics",43.867883,-70.955671
+2019-02-15 21:22,fraud_Bednar PLC,kids_pets,7.28,Lauren,Butler,F,030 Seth Divide Suite 355,Tulsa,OK,74131,36.0557,-96.0602,413574,"Teacher, special educational needs",35.375509,-96.127906
+2019-02-12 19:41,fraud_Fritsch and Sons,health_fitness,5.16,Maria,Roy,F,58665 Nicholas Ford Suite 348,Sheffield,MA,1257,42.1001,-73.3611,2121,Radio producer,42.011916,-72.545479
+2019-03-22 13:44,"fraud_Labadie, Treutel and Bode",shopping_net,6.67,Tammy,Ayers,F,1652 James Mews,Hinckley,OH,44233,41.2419,-81.7453,7646,Medical sales representative,42.033349,-81.957734
+2019-07-28 04:22,fraud_Deckow-O'Conner,grocery_pos,30.14,Kevin,Elliott,M,1852 Vincent Isle Suite 328,Newark Valley,NY,13811,42.2281,-76.1625,4354,Further education lecturer,41.912763,-76.328795
+2019-10-05 18:13,fraud_Mayert Group,shopping_pos,3.54,Keith,Sanders,M,8030 Beck Motorway,Moorhead,MS,38761,33.4783,-90.5142,2870,Chartered public finance accountant,32.964906,-89.681618
+2019-02-18 03:16,"fraud_Terry, Johns and Bins",misc_pos,206.73,Patricia,Leach,F,71309 Martinez Stravenue,Kingsport,TN,37663,36.4715,-82.4834,87124,Warden/ranger,37.386019,-83.133485
+2019-06-02 05:13,"fraud_Schaefer, McGlynn and Bosco",gas_transport,52.34,Tanya,Williams,F,566 Megan Well,Brownville,NY,13615,44.0577,-76.0196,1271,"Producer, radio",44.914364,-76.936842
+2019-12-19 23:18,fraud_Kirlin and Sons,personal_care,19.92,Stacy,Lambert,F,85430 Julie Trafficway Suite 792,Mulberry Grove,IL,62262,38.9311,-89.2463,1810,Race relations officer,38.992976,-89.713971
+2019-01-24 10:44,"fraud_Heller, Gutmann and Zieme",grocery_pos,100.27,Sandra,Davies,F,31954 Eugene Lane Suite 572,Dexter,KS,67038,37.1641,-96.6917,602,"Buyer, industrial",37.678531,-96.25586
+2019-05-31 09:08,fraud_Boyer PLC,misc_pos,1.28,Katherine,Tucker,F,670 Le Meadows Suite 250,Lakeland,FL,33811,27.9865,-82.0139,237282,Clothing/textile technologist,28.686478,-81.553115
+2019-07-19 00:53,fraud_Heathcote LLC,shopping_net,3.83,Scott,Martin,M,7483 Navarro Flats,Freedom,WY,83120,43.0172,-111.0292,471,"Education officer, museum",43.824218,-110.880024
+2020-01-05 09:12,"fraud_Baumbach, Hodkiewicz and Walsh",shopping_pos,8.51,Julie,Johnson,F,9331 Robert Passage Suite 327,Hudson,KS,67545,38.1485,-98.6408,215,Probation officer,37.90009,-99.555505
+2019-06-03 23:30,fraud_Johns-Hoeger,entertainment,14.51,Tanner,Davis,M,2632 Stevens Light Apt. 213,Payson,IL,62360,39.8153,-91.2627,1656,Exhibition designer,39.573516,-90.899633
+2019-05-24 15:21,fraud_Reichel Inc,entertainment,112.84,Kathy,Hughes,F,02110 Lucas Freeway Suite 517,Battle Creek,IA,51006,42.3327,-95.6045,1075,"Teacher, early years/pre",42.436021,-94.73845
+2019-02-26 20:56,fraud_Lesch Ltd,shopping_pos,3.91,James,Leon,M,826 Benjamin Stravenue,Alexandria,VA,22311,38.832,-77.12,321490,"Scientist, biomedical",39.556353,-76.651681
+2019-04-26 23:29,fraud_Pouros-Haag,shopping_pos,769.38,Ashley,Cruz,F,65417 Walsh Radial Suite 691,Saint Amant,LA,70774,30.2385,-90.8435,10076,"Surveyor, rural practice",30.041594,-90.070064
+2019-05-05 13:11,"fraud_O'Connell, Botsford and Hand",home,20.41,Samuel,Johnston,M,16285 Jessica Lights,Birmingham,AL,35229,33.4629,-86.7904,493806,Musician,32.555834,-86.834335
+2019-09-27 18:23,"fraud_Ledner, Hartmann and Feest",health_fitness,77.48,Jason,Hernandez,M,220 Frank Gardens,Hewitt,WI,54441,44.6437,-90.1031,828,Arts development officer,44.576862,-90.187528
+2019-11-26 19:13,fraud_Kilback LLC,food_dining,14.84,Samuel,Farrell,M,428 Michael Tunnel Apt. 377,Cleveland,AL,35049,33.9778,-86.5598,3996,Aid worker,33.57441,-85.911367
+2019-02-26 13:24,"fraud_Romaguera, Cruickshank and Greenholt",shopping_net,6.83,John,Stevens,M,428 Morgan River,Hudson,NY,12534,42.247,-73.7552,17867,Travel agency manager,41.83233,-73.717558
+2019-05-29 08:29,fraud_Rutherford-Mertz,grocery_pos,131.71,Jeremy,Perry,M,797 Jennifer Loop Suite 634,Minnesota Lake,MN,56068,43.8295,-93.8282,1087,Music tutor,44.511005,-92.862561
+2019-04-12 16:01,fraud_Fisher-Schowalter,shopping_net,4.63,Kevin,Elliott,M,1852 Vincent Isle Suite 328,Newark Valley,NY,13811,42.2281,-76.1625,4354,Further education lecturer,41.520956,-76.691041
+2019-03-05 15:59,"fraud_Kutch, Steuber and Gerhold",food_dining,74.53,Ryan,Joseph,M,8850 Jessica Center,Atlantic,VA,23303,37.9073,-75.5089,741,"Geologist, engineering",38.030056,-76.043909
+2020-02-13 14:28,"fraud_Brown, Homenick and Lesch",health_fitness,16.78,Robert,Haynes,M,857 Aaron Circles Suite 398,Johns Island,SC,29455,32.8357,-79.8217,20478,Materials engineer,32.870919,-80.508294
+2019-12-14 20:50,fraud_Lubowitz-Walter,kids_pets,38.08,Nicholas,Thornton,M,5270 Megan Burg Suite 756,Halma,MN,56729,48.6669,-96.5969,140,"Embryologist, clinical",47.81683,-95.699411
+2019-12-27 03:03,fraud_Kutch and Sons,grocery_pos,70.57,Jessica,Shaw,F,5745 Blair Locks,West Columbia,SC,29170,33.9568,-81.1405,52126,Chemical engineer,33.451645,-81.831967
+2019-08-30 01:49,fraud_Koss and Sons,gas_transport,39.21,Morgan,Murray,F,2788 Brittney Island,Blairstown,MO,64726,38.5319,-93.9221,467,Agricultural consultant,38.404936,-93.233733
+2019-03-30 03:22,"fraud_Streich, Hansen and Veum",gas_transport,67.35,Jodi,Foster,F,551 Zachary Freeway,Bailey,NC,27807,35.8072,-78.0892,6629,Call centre manager,35.348017,-77.125345
+2019-05-12 16:49,fraud_Howe Ltd,misc_pos,160.61,Harry,Mckee,M,95351 Sullivan Viaduct Apt. 239,Port Charlotte,FL,33981,26.9379,-82.2388,79008,Quantity surveyor,26.335627,-82.153866
+2019-08-01 14:15,fraud_Crona and Sons,kids_pets,185.03,Stephanie,Taylor,F,598 Martin Pine Suite 365,Saint Paul,MN,55128,44.9913,-92.9487,753116,Fisheries officer,45.850102,-92.829812
+2019-10-19 22:51,fraud_Spencer PLC,entertainment,72.76,Melissa,Meza,F,244 Abbott Parkway,Loxahatchee,FL,33470,26.7383,-80.276,26551,Paramedic,26.095805,-80.633488
+2019-06-02 22:49,fraud_Hirthe-Beier,health_fitness,15.6,Claire,Davis,F,83685 Matthew Center Suite 870,Cherokee Village,AR,72529,36.3011,-91.5281,4726,Pharmacologist,37.167286,-91.070095
+2019-05-17 20:40,fraud_Hoppe-Parisian,kids_pets,9.44,Kathleen,Nash,F,010 Salazar Walk,Cromona,KY,41810,37.1788,-82.695,502,Chief Financial Officer,37.63383,-83.50974
+2019-03-04 04:06,fraud_Pfeffer LLC,grocery_net,76.36,Tammy,Davis,F,77663 Colleen Freeway,Moundsville,WV,26041,39.9148,-80.731,16183,Physiotherapist,39.122629,-81.401296
+2020-01-11 21:16,"fraud_Roob, Conn and Tremblay",shopping_pos,8.98,Emily,Hall,F,8851 Reese Neck,Basye,VA,22810,38.8089,-78.7776,863,"Engineer, mining",38.380021,-78.835388
+2019-10-18 06:51,fraud_Sporer Inc,gas_transport,67.66,Mackenzie,Salazar,F,982 Melissa Lock,Bagley,WI,53801,42.9207,-91.0685,878,Risk analyst,42.272125,-91.873825
+2019-03-24 10:52,fraud_Harris Inc,gas_transport,88.98,Samuel,Sandoval,M,0005 Morrison Land,Mounds,OK,74047,35.8896,-96.0887,7163,Fitness centre manager,36.046528,-95.52101
+2019-11-15 01:37,fraud_Conroy-Cruickshank,gas_transport,82.06,Melissa,Meza,F,244 Abbott Parkway,Loxahatchee,FL,33470,26.7383,-80.276,26551,Paramedic,26.908371,-80.745046
+2020-02-10 23:21,fraud_Morissette LLC,entertainment,645.21,Cynthia,Davis,F,7177 Steven Forges,Sixes,OR,97476,42.825,-124.4409,217,Retail merchandiser,43.70353,-124.99753
+2019-08-26 19:41,"fraud_Altenwerth, Cartwright and Koss",shopping_net,12.58,Jessica,Ward,F,72269 Elizabeth Field Apt. 132,Phoenix,AZ,85020,33.5623,-112.0559,1312922,Contractor,32.792862,-112.450488
+2019-05-05 09:09,fraud_Christiansen-Gusikowski,misc_pos,239.55,Ann,Lawson,F,144 Evans Islands Apt. 683,Burbank,WA,99323,46.1966,-118.9017,3684,Musician,46.49994,-119.655371
+2019-02-26 17:37,fraud_Lynch-Wisozk,home,50.58,Billy,Gallagher,M,673 Delgado Burg,Greenwich,NJ,8323,39.4055,-75.3209,804,Insurance risk surveyor,39.960904,-75.706505
+2019-12-25 17:53,"fraud_Douglas, DuBuque and McKenzie",travel,9.43,Kelly,Zimmerman,F,1893 Katie Tunnel,Westerville,NE,68881,41.4193,-99.3844,73,Product designer,41.800273,-99.131367
+2019-09-07 14:20,"fraud_Runte, Green and Emard",health_fitness,3.01,Wayne,Payne,M,587 Bradley Inlet Suite 281,Cuyahoga Falls,OH,44223,41.1464,-81.5107,47772,Equities trader,41.85751,-81.590654
+2019-12-18 00:54,"fraud_Lehner, Mosciski and King",misc_net,19.58,William,Martinez,M,0207 Griffith Plains Apt. 544,Louisiana,MO,63353,39.4336,-91.0664,4593,"Teacher, early years/pre",39.999943,-91.729784
+2019-01-28 04:42,"fraud_Jenkins, Hauck and Friesen",gas_transport,59.32,Kimberly,Martin,F,1943 Dennis Inlet Suite 145,Hurricane,WV,25526,38.4257,-81.9943,21902,Sub,39.42111,-81.300677
+2019-08-03 12:58,fraud_Kub PLC,personal_care,7.73,Crystal,Fuller,F,000 Jennifer Mills,Issaquah,WA,98027,47.4974,-122.0107,50489,Osteopath,46.692019,-122.925963
+2019-07-28 01:52,"fraud_Okuneva, Schneider and Rau",shopping_pos,9.3,Jeremy,Perry,M,797 Jennifer Loop Suite 634,Minnesota Lake,MN,56068,43.8295,-93.8282,1087,Music tutor,43.047375,-94.345932
+2019-12-01 12:36,fraud_Padberg-Rogahn,entertainment,83.67,Stanley,Mayo,M,3433 Jones Branch,Fiddletown,CA,95629,38.5234,-120.6763,832,Immigration officer,38.944919,-121.440173
+2020-01-20 18:43,fraud_Haley Group,misc_pos,2.2,Michael,Fisher,M,401 Escobar Port,East Troy,WI,53120,42.8035,-88.4092,9679,"Engineer, production",43.541143,-89.187831
+2019-12-19 04:32,fraud_Halvorson Group,misc_pos,37.51,John,Miller,M,153 Mccullough Springs Apt. 857,Lamberton,MN,56152,44.2378,-95.2739,1507,Land/geomatics surveyor,43.681366,-94.707052
+2019-01-02 18:58,"fraud_Schumm, McLaughlin and Carter",food_dining,34.99,Christopher,Luna,M,242 Brian Mountain,Laredo,TX,78040,27.5155,-99.4986,248858,Video editor,26.921578,-99.930464
+2019-12-27 22:23,fraud_Hermann-Gaylord,misc_pos,1.26,Teresa,Stein,F,2838 White Fields Apt. 473,Brunson,SC,29911,32.9413,-81.1807,1725,Social researcher,33.02671,-81.645555
+2020-02-20 01:13,fraud_Bailey-Morar,grocery_pos,293.05,Charles,Moreno,M,838 Franklin Prairie Apt. 902,Key West,FL,33040,24.6557,-81.3824,32891,Town planner,23.722663,-81.030613
+2019-12-22 20:14,fraud_Abshire PLC,entertainment,73.01,Benjamin,Rogers,M,24191 Elizabeth Mill,Bolivar,PA,15923,40.3673,-79.1605,1770,"Administrator, local government",40.509136,-80.117542
+2020-03-07 18:37,fraud_Kilback Group,food_dining,72.24,Lisa,Mendez,F,44259 Beth Station Suite 215,Lahoma,OK,73754,36.385,-98.0727,1078,"Programme researcher, broadcasting/film/video",35.484044,-97.743933
+2019-12-14 13:35,"fraud_Hermiston, Pacocha and Smith",health_fitness,70.13,Susan,Shah,F,9016 Jordan Bypass Apt. 516,Cranks,KY,40820,36.7558,-83.1838,581,"Psychologist, counselling",37.681978,-83.527367
+2019-10-25 19:30,fraud_Schoen Ltd,kids_pets,100.89,Michael,Williams,M,35822 Clayton Street Apt. 679,Great Mills,MD,20634,38.2674,-76.4954,5927,Art therapist,38.126927,-76.862167
+2019-06-10 17:36,fraud_Monahan-Morar,personal_care,47.98,Kathleen,Thompson,F,199 Patterson Fords Apt. 132,Naples,FL,34112,26.1184,-81.7361,276002,"Pilot, airline",25.244682,-81.959847
+2019-11-26 21:04,"fraud_Romaguera, Wehner and Tromp",kids_pets,111.09,Michael,Francis,M,1833 Jeanette Stravenue,Belgrade,MT,59714,45.7801,-111.1439,18182,"Engineer, drilling",46.028156,-110.479348
+2019-01-06 21:47,"fraud_Bins, Balistreri and Beatty",shopping_pos,7.48,Lindsay,Wilson,F,7618 Gonzales Mission,Centerview,MO,64019,38.7897,-93.8702,2368,Electronics engineer,39.169529,-94.576394
+2019-02-12 16:14,"fraud_Douglas, DuBuque and McKenzie",travel,5.63,Mike,Tran,M,17355 Mendoza Bypass Suite 059,Linthicum Heights,MD,21090,39.2092,-76.6681,9784,"Conservator, furniture",38.628565,-76.177166
+2019-01-21 12:26,fraud_Donnelly LLC,entertainment,193.65,Joanna,Hudson,F,2924 Bobby Trafficway,Sebring,FL,33872,27.4703,-81.4872,50835,Environmental consultant,28.090188,-82.158067
+2019-06-05 03:29,"fraud_Lockman, West and Runte",grocery_pos,132.79,Jamie,Olson,F,3423 Michael Canyon Suite 276,River,KY,41254,37.8795,-82.7251,571,Quarry manager,38.197879,-83.57032
+2019-03-23 23:46,fraud_Schoen-Quigley,kids_pets,38.53,Jacqueline,Caldwell,F,54220 April Union Suite 403,Riverview,MI,48193,42.1782,-83.2461,15623,Writer,42.329648,-82.974097
+2019-02-04 19:21,fraud_Conroy Ltd,shopping_pos,7.54,Tina,Lawrence,F,12444 Jacob Pines,Nobleboro,ME,4555,44.0943,-69.4828,1643,Financial trader,44.081169,-68.541122
+2019-06-24 04:48,fraud_Luettgen PLC,gas_transport,63.83,William,Martinez,M,0207 Griffith Plains Apt. 544,Louisiana,MO,63353,39.4336,-91.0664,4593,"Teacher, early years/pre",39.248847,-90.818267
+2019-05-24 10:01,fraud_Reynolds-Schinner,misc_pos,66.08,Maria,Garcia,F,865 Thomas Village,Orangeburg,NY,10962,41.0442,-73.9609,5950,Records manager,40.341682,-73.634879
+2019-08-31 18:33,"fraud_Schuppe, Nolan and Hoeger",shopping_pos,127.51,Kenneth,Sanchez,M,0110 Ashley Forest,Tekoa,WA,99033,47.2271,-117.0819,895,Clothing/textile technologist,47.071724,-116.534024
+2019-04-08 03:38,fraud_Bogisich Inc,grocery_pos,59.35,Kenneth,Doyle,M,8614 Reed Glen,West Harrison,NY,10604,41.0592,-73.7395,11250,Lexicographer,40.801854,-73.210696
+2019-12-01 09:26,fraud_Hudson-Ratke,grocery_pos,172.76,Cody,Dean,M,737 Thomas Wall Apt. 502,West Bethel,ME,4286,44.402,-70.8601,47,Chief Operating Officer,45.347207,-70.517661
+2019-07-21 04:18,fraud_Metz-Boehm,shopping_pos,138.69,Susan,Mills,F,005 Cody Estates,Louisville,KY,40202,38.2507,-85.7476,736284,Engineering geologist,39.108925,-86.373045
+2019-11-03 00:46,fraud_Ledner-Pfannerstill,gas_transport,40.7,David,Rogers,M,265 Mullen Park Apt. 307,Summerfield,NC,27358,36.2245,-79.8901,14075,"Buyer, industrial",35.242525,-79.491382
+2020-01-19 20:20,"fraud_Hartmann, Rowe and Hermann",travel,6.66,Randy,Murphy,M,0356 Sarah Light,Ballwin,MO,63021,38.577,-90.5255,92608,"Engineer, communications",38.876886,-90.437833
+2019-01-11 13:19,"fraud_Kling, Howe and Schneider",home,23.57,Mary,Schmidt,F,022 Moore Island,New York City,NY,10162,40.7699,-73.9511,1577385,Audiological scientist,40.569664,-73.599976
+2019-01-14 15:23,fraud_Kirlin and Sons,personal_care,201.37,Lawrence,Davis,M,7421 Serrano Lane Apt. 580,Powell,TN,37849,36.0435,-84.04,25459,"Teacher, special educational needs",35.249326,-83.147533
+2019-12-03 16:07,fraud_Hills-Boyer,personal_care,20.7,Sabrina,Johnson,F,320 Nicholson Orchard,Thompson,UT,84540,38.9999,-109.615,46,"Surveyor, minerals",39.775559,-109.810641
+2019-01-19 06:17,fraud_Auer-Mosciski,grocery_pos,100.53,Sara,Ramirez,F,23843 Scott Island,Birmingham,IA,52535,40.8626,-91.9534,888,Camera operator,39.895225,-92.435832
+2019-08-25 16:16,fraud_Ullrich Ltd,kids_pets,77.25,Jessica,Smith,F,06808 Ryan Valleys,Dubre,KY,42731,36.8421,-85.5396,341,Insurance risk surveyor,37.818221,-85.081961
+2019-12-24 04:11,"fraud_Eichmann, Bogan and Rodriguez",gas_transport,109.04,Stephanie,Gill,F,43039 Riley Greens Suite 393,Orient,WA,99160,48.8878,-118.2105,149,Special educational needs teacher,48.429062,-117.331927
+2019-09-02 08:30,fraud_Turner and Sons,shopping_pos,2.1,Jeremy,White,M,9443 Cynthia Court Apt. 038,Boulder,MT,59632,46.2306,-112.1138,1939,Patent attorney,46.344172,-111.838349
+2019-03-15 04:28,"fraud_Johnson, Runolfsdottir and Mayer",misc_net,14.72,Margaret,Mendez,F,7952 Karen Pike,De Soto,KS,66018,38.9462,-94.9714,5760,Chief Executive Officer,38.115305,-95.061986
+2019-04-22 19:25,"fraud_Durgan, Gislason and Spencer",home,147.76,Lisa,Lowe,F,574 David Locks Suite 207,Cottekill,NY,12419,41.8467,-74.1038,722,Comptroller,41.458666,-74.298328
+2020-02-23 16:02,fraud_Fahey Inc,kids_pets,45.37,Joe,Howard,M,109 Brian Lights Apt. 504,Shippingport,PA,15077,40.6025,-80.3863,198,Secretary/administrator,41.57891,-81.301689
+2020-01-19 16:45,fraud_Johnston-Casper,travel,5.17,Joshua,Mendoza,M,4215 Miranda Field Suite 326,Tallmansville,WV,26237,38.8564,-80.158,571,Accounting technician,38.065461,-80.841897
+2020-03-09 12:29,"fraud_Hahn, Douglas and Schowalter",travel,1.84,William,Skinner,M,524 Wu Spurs Suite 894,Mount Hope,AL,35651,34.4793,-87.4769,1312,"Librarian, academic",34.263756,-87.197137
+2020-01-03 05:40,fraud_Kuhic Inc,grocery_pos,145.74,Brooke,Rodriguez,F,901 Todd Gardens Apt. 466,Mountain Center,CA,92561,33.6401,-116.5567,1661,"Therapist, music",34.033026,-115.989988
+2019-12-18 20:09,fraud_Breitenberg LLC,travel,452.97,Shawn,King,M,31493 Garcia Summit,Athena,OR,97813,45.8289,-118.4971,1302,Dealer,46.616946,-119.269511
+2019-05-07 16:16,"fraud_Conroy, Balistreri and Gorczany",health_fitness,58.93,Jared,Velazquez,M,01479 Murray Circle,Matawan,NJ,7747,40.4109,-74.238,30770,Drilling engineer,39.643019,-74.03323
+2019-08-03 12:06,fraud_Friesen-Ortiz,personal_care,77.19,Lisa,Lowe,F,574 David Locks Suite 207,Cottekill,NY,12419,41.8467,-74.1038,722,Comptroller,42.644193,-74.218208
+2019-01-18 19:35,fraud_Auer LLC,personal_care,5.32,Taylor,Khan,F,658 Diane Glen Apt. 677,North Washington,PA,16048,41.0472,-79.8089,139,Patent attorney,40.121418,-79.962979
+2019-08-08 19:09,fraud_Brown Inc,kids_pets,40.47,Michael,Flores,M,70761 Fitzpatrick Brooks Suite 631,Saxon,WI,54559,46.4959,-90.4383,795,Television/film/video producer,46.010548,-89.953558
+2019-08-31 13:21,"fraud_Cole, Hills and Jewess",home,28.86,Erica,Briggs,F,3310 Davidson Spurs Apt. 107,Oolitic,IN,47451,38.8938,-86.5246,1228,Counsellor,38.001256,-85.688551
+2019-06-24 11:49,fraud_Terry-Huel,shopping_net,7.01,Jack,Hill,M,5916 Susan Bridge Apt. 939,Grenada,CA,96038,41.6125,-122.5258,589,Systems analyst,42.300827,-122.753165
+2019-07-24 10:44,fraud_Rutherford-Mertz,grocery_pos,38.73,Kenneth,Sanchez,M,0110 Ashley Forest,Tekoa,WA,99033,47.2271,-117.0819,895,Clothing/textile technologist,46.716345,-116.150029
+2019-08-18 23:35,fraud_Kutch-Wilderman,home,64.7,Kayla,Jones,F,6033 Young Track Suite 804,East Canaan,CT,6024,42.0158,-73.2913,647,Comptroller,42.898105,-73.758079
+2019-11-20 15:41,fraud_Ruecker-Mayert,kids_pets,25.63,Anna,Logan,F,3522 Park Wells Suite 528,Cleveland,TX,77327,30.33,-95.0202,34153,Building surveyor,30.493319,-95.077771
+2019-05-19 19:12,fraud_Waelchi-Wolf,kids_pets,123.8,Ruth,Fuller,F,37732 Joe Courts Apt. 752,Darien,GA,31305,31.3826,-81.4312,5989,Tax adviser,32.197526,-81.971648
+2019-05-15 02:59,fraud_Wiza LLC,misc_pos,38.27,Louis,Fisher,M,45654 Hess Rest,Fort Washakie,WY,82514,43.0048,-108.8964,1645,Freight forwarder,43.939953,-108.069666
+2019-02-07 14:24,fraud_Shanahan-Lehner,personal_care,93.65,Michael,Olson,M,558 Michael Estates,Luray,MO,63453,40.4931,-91.8912,519,Town planner,39.760719,-92.866119
+2019-08-20 18:08,fraud_Shields-Wunsch,health_fitness,65.24,Jacob,Dawson,M,663 Anna Plaza,Marienville,PA,16239,41.4622,-79.1306,4172,"Copywriter, advertising",41.950721,-78.979879
+2019-05-03 16:47,"fraud_Herman, Treutel and Dickens",misc_net,3.22,Roberta,Mccarthy,F,94431 Matthew Mall Suite 296,Plymouth,CT,6782,41.6611,-73.0449,2376,Herpetologist,41.138261,-73.894806
+2020-02-24 17:15,"fraud_Windler, Goodwin and Kovacek",home,85.97,James,Lynch,M,5155 Mary Common Apt. 927,Utica,PA,16362,41.4798,-79.9403,1102,Garment/textile technologist,42.220705,-79.079939
+2019-01-29 11:42,fraud_Deckow-O'Conner,grocery_pos,102.27,Patrick,Torres,M,27386 Snyder Station,Oxford,MI,48371,42.8223,-83.2829,24840,Agricultural consultant,42.935082,-84.016313
+2019-07-21 16:14,fraud_Kling-Ernser,entertainment,29.09,Sherry,Martinez,F,144 Yu Locks Apt. 754,Garrattsville,NY,13342,42.6315,-75.1866,165,Naval architect,42.122058,-75.607543
+2019-10-08 10:46,fraud_Bins-Rice,gas_transport,62.07,Jeremy,Roberson,M,25887 Martin Inlet,Graniteville,VT,5654,44.1554,-72.4847,970,Agricultural consultant,44.81626,-71.834154
+2019-01-22 16:18,"fraud_Larkin, Stracke and Greenfelder",entertainment,38.02,Andrea,Cruz,F,26572 Hodge Villages Suite 512,Mifflin,PA,17058,40.5553,-77.4001,1909,Mining engineer,41.028142,-77.002815
+2020-01-31 22:42,"fraud_Haley, Jewess and Bechtelar",shopping_pos,9.21,Candice,Brown,F,9412 Harris Mews,O Brien,TX,79539,33.3749,-99.8473,178,Warden/ranger,33.816484,-99.975065
+2019-03-24 20:54,"fraud_Kling, Howe and Schneider",home,109.46,Brenda,Perez,F,033 Tara Brook Suite 523,Coyle,OK,73027,35.8985,-97.2607,1493,Amenity horticulturist,36.88466,-96.994129
+2019-08-01 02:59,fraud_Dach-Nader,misc_net,17.85,Marcia,Molina,F,6744 Jimmy Extensions,Port Gibson,NY,14537,43.033,-77.1575,207,Database administrator,42.976249,-77.942619
+2019-05-31 15:29,fraud_Lesch Ltd,shopping_pos,7.56,Rachel,Daniels,F,561 Little Plain Apt. 738,Wetmore,MI,49895,46.3535,-86.6345,765,Immunologist,46.213192,-86.247893
+2020-01-07 03:43,"fraud_Raynor, Feest and Miller",gas_transport,61.21,Cristian,Jones,M,0423 Kirby Field Suite 623,Wilmette,IL,60091,42.0765,-87.7246,27020,Trade mark attorney,41.487864,-88.554591
+2019-12-08 05:32,"fraud_Reilly, Heaney and Cole",gas_transport,36.73,Dale,Smith,M,25036 Contreras Turnpike Suite 270,Purmela,TX,76566,31.4841,-97.9903,258,Web designer,31.513699,-98.338272
+2019-02-22 08:17,fraud_Cummings LLC,gas_transport,95.94,David,Rodriguez,M,821 Solis Points,Muskegon,MI,49440,43.2326,-86.2492,128715,Historic buildings inspector/conservation officer,44.148193,-86.337338
+2019-08-23 14:46,fraud_Gibson-Deckow,entertainment,97.87,Paula,Estrada,F,350 Stacy Glens,Spencer,SD,57374,43.7557,-97.5936,343,"Development worker, international aid",44.175538,-97.814175
+2019-06-11 21:04,"fraud_Berge, Kautzer and Harris",personal_care,21.2,James,Reese,M,26975 Richardson Mills Apt. 402,Sontag,MS,39665,31.6453,-90.1801,1196,"Librarian, academic",31.182176,-90.939246
+2019-06-03 20:40,"fraud_Bahringer, Schoen and Corkery",shopping_pos,3.88,Megan,Bernard,F,128 Nathan Ramp,Barneveld,NY,13304,43.2237,-75.1612,1684,IT trainer,43.792294,-74.213243
+2019-07-21 01:26,"fraud_Kovacek, Dibbert and Ondricka",grocery_pos,155.95,Michael,Jones,M,754 Smith Isle,Amsterdam,OH,43903,40.4731,-80.9596,2208,Mental health nurse,39.961532,-81.025187
+2019-06-16 01:09,"fraud_Mosciski, Gislason and Mertz",grocery_pos,137.95,John,Chandler,M,88325 Brandon Greens Apt. 477,Detroit,MI,48202,42.377,-83.0796,673342,Broadcast presenter,42.829149,-82.738717
+2019-02-09 00:59,"fraud_Lind, Huel and McClure",gas_transport,68.92,Curtis,Young,M,4319 Watson Shoals Suite 658,Falconer,NY,14733,42.1239,-79.1895,3833,Metallurgist,41.634743,-78.649186
+2019-05-09 17:14,"fraud_Stanton, Jakubowski and Baumbach",shopping_net,149.08,Barbara,Nelson,F,7337 Browning Falls Suite 027,Valdosta,GA,31605,30.946,-83.2474,94325,Educational psychologist,31.862155,-83.731549
+2019-07-21 01:37,fraud_Cole PLC,grocery_pos,148.64,Jerry,Robinson,M,212 Mary Stream,Arcadia,MI,49613,44.5232,-86.2061,680,"Designer, jewellery",44.317276,-86.007522
+2019-11-11 19:49,fraud_Swift PLC,kids_pets,5.58,Lauren,Anderson,F,11014 Chad Lake Apt. 573,Heart Butte,MT,59448,48.2777,-112.8456,743,Water engineer,49.166064,-112.982259
+2019-04-20 07:49,"fraud_Eichmann, Bogan and Rodriguez",gas_transport,66.94,Joshua,Mendoza,M,4215 Miranda Field Suite 326,Tallmansville,WV,26237,38.8564,-80.158,571,Accounting technician,38.797965,-79.248
+2019-04-05 14:44,"fraud_Kuhic, Bins and Pfeffer",shopping_net,208.28,Margaret,Mendez,F,7952 Karen Pike,De Soto,KS,66018,38.9462,-94.9714,5760,Chief Executive Officer,38.731663,-95.531763
+2019-10-26 15:38,fraud_Crona and Sons,kids_pets,15.77,Debra,Eaton,F,72743 Brian Run,Paradise Valley,AZ,85253,33.5494,-111.9565,17047,Building surveyor,33.767684,-112.809857
+2019-03-03 12:23,fraud_Ullrich Ltd,kids_pets,92.07,Robert,Ashley,M,1250 Christopher Prairie Suite 016,Port Costa,CA,94569,38.046,-122.1866,198,Armed forces training and education officer,38.746862,-122.023994
+2019-12-22 12:02,fraud_Fritsch LLC,travel,6.75,Randy,Wood,M,542 Howe Mission Apt. 092,Port Richey,FL,34668,28.3011,-82.6927,42619,Environmental education officer,28.487134,-81.825307
+2020-01-02 09:09,fraud_Bradtke PLC,grocery_pos,81.41,Mary,Mcintyre,F,77921 Costa Villages,Eugene,OR,97403,44.0385,-123.0614,191096,"Scientist, physiological",43.687505,-122.676688
+2019-12-16 13:39,fraud_Waters-Cruickshank,health_fitness,144.92,Kevin,Walters,M,87227 Tapia Burgs,Auburn,ME,4210,44.0948,-70.239,23045,Tourist information centre manager,44.009657,-71.205211
+2019-05-25 19:32,"fraud_Hauck, Dietrich and Funk",kids_pets,21.61,Benjamin,Harris,M,0881 Lori Pines,Chester,MD,21619,38.9583,-76.2842,5848,Paediatric nurse,39.417509,-76.643548
+2019-10-03 18:47,fraud_Pagac LLC,shopping_pos,4.42,Grace,Williams,F,28812 Charles Mill Apt. 628,Plantersville,AL,36758,32.6176,-86.9475,1412,Drilling engineer,32.823121,-86.037454
+2019-08-06 09:51,fraud_Brown PLC,misc_net,173.53,Amber,Perez,F,954 Reyes Ways,Fulton,SD,57340,43.7588,-97.8712,355,Financial adviser,43.323303,-97.804243
+2019-02-24 21:47,fraud_Ernser-Feest,home,43.34,Kimberly,Webb,F,380 Martin Mission,Girard,GA,30426,33.0437,-81.7106,1100,"Conservator, museum/gallery",33.241808,-81.088451
+2019-08-13 20:49,fraud_Pacocha-Weissnat,kids_pets,83.21,Angie,Jones,F,6970 Blake Trail,Clearwater,FL,33760,27.9004,-82.7152,172247,"Geneticist, molecular",28.60395,-82.154178
+2019-12-09 06:56,fraud_Smith-Stokes,misc_pos,24.29,Joseph,Davis,M,941 Adam Stravenue,Nazareth,TX,79063,34.5444,-102.1069,686,Petroleum engineer,34.189924,-102.785117
+2019-10-17 01:09,fraud_McDermott-Weimann,grocery_pos,65.78,Christopher,Gregory,M,9579 Porter Tunnel,Wauchula,FL,33873,27.5517,-81.8074,14742,Teaching laboratory technician,27.64159,-82.656546
+2019-12-12 21:25,fraud_Thompson-Gleason,health_fitness,76.24,John,Clarke,M,27909 Peter Motorway,Cadiz,KY,42211,36.802,-87.8286,13422,Commissioning editor,36.475921,-87.55775
+2019-07-20 22:14,"fraud_Quitzon, Green and Bashirian",shopping_pos,764.91,Angela,Ross,F,0107 Clements Point,American Fork,UT,84003,40.3928,-111.7941,42384,Futures trader,39.910293,-111.946381
+2019-11-24 13:46,fraud_Sawayn PLC,shopping_pos,1.1,Sharon,Smith,F,17666 David Valleys,Sun City,CA,92585,33.7467,-117.1721,54287,"Designer, exhibition/display",33.589698,-116.709962
+2019-08-08 08:38,fraud_Deckow-O'Conner,grocery_pos,183.73,Kimberly,Gonzalez,F,72966 Shannon Pass Apt. 391,Bauxite,AR,72011,34.5091,-92.4828,4074,"Scientist, audiological",35.289104,-91.829297
+2020-03-02 22:53,fraud_Bednar Group,misc_net,1004.26,Daniel,Escobar,M,61390 Hayes Port,Romulus,MI,48174,42.2203,-83.3583,31515,Police officer,42.907519,-83.161176
+2019-11-05 16:06,"fraud_Roob, Conn and Tremblay",shopping_pos,6.7,Dawn,Tucker,F,789 Herring Manors,Houston,TX,77007,29.7736,-95.4034,2906700,"Copywriter, advertising",30.388238,-94.896963

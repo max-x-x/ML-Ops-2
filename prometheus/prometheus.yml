@@ -1,0 +1,16 @@
+global:
+  scrape_interval: 1s
+  evaluation_interval: 1s
+
+scrape_configs:
+  - job_name: 'node'
+    static_configs:
+      - targets: ['node-exporter:9100']
+
+  - job_name: 'fraud_detector'
+    static_configs:
+      - targets: ['fraud_detector:8000']
+
+  - job_name: 'scoring_writer'
+    static_configs:
+      - targets: ['scoring_writer:8001']
